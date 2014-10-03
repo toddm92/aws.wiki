@@ -1,3 +1,12 @@
+### Cloud Formation
+
+**Template validation**
+
+`aws cloudformation validate-template --template-body file://myCFN.template.json`
+
+`aws cloudformation validate-template --template-url https://s3.amazonaws.com/cfn/myCFN.template.json`
+
+
 ### EC2
 
 **Describing**
