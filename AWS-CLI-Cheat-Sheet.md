@@ -6,6 +6,10 @@
 
 `aws cloudformation validate-template --template-url https://s3.amazonaws.com/cfn/myCFN.template.json`
 
+**Listing stacks**
+
+`aws cloudformation list-stacks --stack-status-filter [ CREATE_COMPLETE | UPDATE_COMPLETE | etc.. ]`
+
 
 ### EC2
 
