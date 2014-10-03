@@ -1,4 +1,4 @@
-### Cloud Formation
+### CloudFormation
 
 **Template validation**
 
@@ -15,6 +15,21 @@
 `aws cloudformation describe-stack-events --stack-name <stack_name>`
 
 `aws cloudformation list-stack-resources --stack-name <stack_name>`
+
+
+***
+
+### CloudTrail
+
+**Creating a subscription**
+
+`aws cloudtrail create-subscription --name=cloudtrail-logs-ue1 --s3-use-bucket=cloudtrail-logs --s3-prefix=stage --sns-new-topic=cloudtrail-stage-notify-ue1`
+
+**Describing and getting status**
+
+`aws cloudtrail describe-trails`
+
+`aws cloudtrail get-trail-status --name cloudtrail-logs-ue1`
 
 
 ***
