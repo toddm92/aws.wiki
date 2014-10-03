@@ -14,6 +14,10 @@
 
 `aws ec2 terminate-instances --instance-ids <instance-id>`
 
+**Viewing console output**
+
+`aws ec2 get-console-output --instance-id <instance-id>`
+
 
 ### ELB
 
