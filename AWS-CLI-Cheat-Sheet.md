@@ -17,6 +17,8 @@
 `aws cloudformation list-stack-resources --stack-name <stack_name>`
 
 
+***
+
 ### EC2
 
 **Describing**
@@ -37,6 +39,8 @@
 
 `aws ec2 get-console-output --instance-id <instance-id>`
 
+
+***
 
 ### ELB
 
