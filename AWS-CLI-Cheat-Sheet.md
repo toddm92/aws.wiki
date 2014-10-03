@@ -1,3 +1,20 @@
+### EC2
+
+**Describing**
+
+`aws ec2 describe-instances --instance-ids <instance-id>`
+
+**Starting, stopping, rebooting and killing an instance**
+
+`aws ec2 start-instances --instance-ids <instance-id>`
+
+`aws ec2 stop-instances --instance-ids <instance-id>`
+
+`aws ec2 reboot-instances --instance-ids <instance-id>`
+
+`aws ec2 terminate-instances --instance-ids <instance-id>`
+
+
 ### ELB
 
 **Describing**
