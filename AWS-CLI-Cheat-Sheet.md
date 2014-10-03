@@ -10,6 +10,12 @@
 
 `aws cloudformation list-stacks --stack-status-filter [ CREATE_COMPLETE | UPDATE_COMPLETE | etc.. ]`
 
+**Viewing stack events and resources**
+
+`aws cloudformation describe-stack-events --stack-name <stack_name>`
+
+`aws cloudformation list-stack-resources --stack-name <stack_name>`
+
 
 ### EC2
 
