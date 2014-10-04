@@ -58,6 +58,10 @@
 
 `aws ec2 describe-images --image-ids <ami-id>`
 
+**Creating an AMI**
+
+`aws ec2 create-image --instance-id <instance-id> --name myAMI --description 'Test AMI'`
+
 
 ***
 
