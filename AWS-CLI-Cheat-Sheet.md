@@ -66,6 +66,18 @@
 
 `aws ec2 describe-security-groups --group-names <group-name>`
 
+### VPC
+
+`aws ec2 describe-vpcs`
+
+`aws ec2 describe-subnets --filters Name=vpc-id,Values=<vpc-id>`
+
+`aws ec2 describe-route-tables --filters Name=vpc-id,Values=<vpc-id>`
+
+`aws ec2 describe-network-acls --filters Name=vpc-id,Values=<vpc-id>`
+
+`aws ec2 describe-vpc-peering-connections`
+
 
 ***
 
