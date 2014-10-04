@@ -62,6 +62,10 @@
 
 `aws ec2 create-image --instance-id <instance-id> --name myAMI --description 'Test AMI'`
 
+**Viewing a security group**
+
+`aws ec2 describe-security-groups --group-names <group-name>`
+
 
 ***
 
