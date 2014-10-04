@@ -54,6 +54,10 @@
 
 `aws ec2 get-console-output --instance-id <instance-id>`
 
+**Listing images**
+
+`aws ec2 describe-images --image-ids <ami-id>`
+
 
 ***
 
