@@ -84,3 +84,16 @@
 **Viewing the health of your ELB instances**
 
 `aws elb describe-instance-health --load-balancer-name <lb-name>`
+
+
+***
+
+### IAM
+
+**Uploading a server certificate**
+
+`aws iam upload-server-certificate --server-certificate-name my.cert.com --certificate-body file://my.cert.com.crt --private-key file://my.cert.com.key --certificate-chain file://Verisign_Chain_CA.crt`
+
+**Listing your certificates**
+
+`aws iam list-server-certificates`
