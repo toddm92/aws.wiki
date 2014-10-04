@@ -25,7 +25,7 @@
 
 `aws cloudtrail create-subscription --name=cloudtrail-logs-ue1 --s3-use-bucket=cloudtrail-logs --s3-prefix=stage --sns-new-topic=cloudtrail-stage-notify-ue1`
 
-**Describing and getting status**
+**Describing and retrieving status**
 
 `aws cloudtrail describe-trails`
 
