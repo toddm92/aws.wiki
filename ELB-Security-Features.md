@@ -89,3 +89,27 @@ When establishing a secure connection, the server and client must agree on a com
 `{ "Name" : "EXP-KRB5-RC4-SHA", "Value"               : "false" },`
 
 `{ "Name" : "EXP-KRB5-RC4-MD5", "Value"               : "false" }`
+
+### New Features
+
+**Enabling Cross Zone Load Balancing**
+
+The load balancer routes traffic to the back-end instances across all Availability Zones.
+
+`"CrossZone"             : "true"`
+
+**Configuring a Connection Draining Policy**
+
+Connection draining ensures that the load balancer completes serving all in-flight requests made to a registered instance when the instance is deregistered or becomes unhealthy.
+
+`"ConnectionDrainingPolicy": {`
+
+  `"Enabled"             : "true",`
+
+  `"Timeout"             : "60"`
+
+`}`
+
+**Setting up Access Logging**
+
+Creating the S3 bucket and policy to store the load balancer access logs.  CloudFormation generates a unique physicalID and uses that ID for the bucket name.  The bucket name produced will look similar to this: <template-name>-s3loggingbucket-12345678.
