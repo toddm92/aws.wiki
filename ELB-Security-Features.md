@@ -34,11 +34,13 @@ Elliptic Curve Cryptography (ECDHE) cipher suites. Most major browsers now suppo
 
 `{ "Name" : "ECDHE-ECDSA-AES256-SHA",        "Value" : "true" }`
 
+
 **Server Order Preference**
 
 When establishing a secure connection, the server and client must agree on a common cipher suite from a prioritized list of ciphers that they both support.  The load balancer will select a cipher suite based on the server’s prioritization of cipher suites rather than the client’s.
 
 `{ "Name" : "Server-Defined-Cipher-Order",    "Value" : "true" }`
+
 
 **Disable Deprecated SSL Ciphers**
 
@@ -98,6 +100,7 @@ The load balancer routes traffic to the back-end instances across all Availabili
 
 `"CrossZone"             : "true"`
 
+
 **Configuring a Connection Draining Policy**
 
 Connection draining ensures that the load balancer completes serving all in-flight requests made to a registered instance when the instance is deregistered or becomes unhealthy.
@@ -109,6 +112,7 @@ Connection draining ensures that the load balancer completes serving all in-flig
   `"Timeout"             : "60"`
 
 `}`
+
 
 **Setting up Access Logging**
 
