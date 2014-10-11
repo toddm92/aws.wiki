@@ -136,6 +136,5 @@ Creating the S3 bucket and policy to store the load balancer access logs.  Cloud
       } ]
     }
   }
-
 }
 </code></pre>
