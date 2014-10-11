@@ -124,4 +124,4 @@ Enabling the access logging policy.
 },
 </code></pre>
 
-The entire [ELB template](https://github.com/toddm92/aws/blob/master/templates/cfn/elb-template.json)
+The entire [ELB template].(https://github.com/toddm92/aws/blob/master/templates/cfn/elb-template.json)
