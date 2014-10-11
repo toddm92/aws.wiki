@@ -113,3 +113,13 @@ Creating the S3 bucket and policy to store the load balancer access logs.  Cloud
   }
 }
 </code></pre>
+
+Enabling the access logging policy.
+
+<pre><code>
+"AccessLoggingPolicy" : { 
+  "S3BucketName"        : { "Ref" : "S3LoggingBucket" }, 
+  "Enabled"             : "true", 
+  "EmitInterval"        : "60" 
+},
+</code></pre>
