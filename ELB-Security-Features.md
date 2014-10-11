@@ -120,20 +120,36 @@ Creating the S3 bucket and policy to store the load balancer access logs.  Cloud
 `},`
  
 `"S3LoggingBucketPolicy": {`
+
   `"Type" : "AWS::S3::BucketPolicy",`
+
   `"Properties" : {`
+
     `"Bucket"                : { "Ref" : "S3LoggingBucket" },`
+
     `"PolicyDocument" : {`
+
       `"Version"             : "2008-10-17",`
+
       `"Statement"           : [ {`
+
         `"Effect"            : "Allow",`
+
         `"Resource" : {`
+
           `"Fn::Join" : [ "", [ "arn:aws:s3:::", { "Ref": "S3LoggingBucket" }, "/AWSLogs/", { "Ref": "AWS::AccountId" }, "/*" ] ]`
+
         `},`
+
         `"Principal"         : { "AWS": "*" },`
+
         `"Action"            : [ "s3:PutObject" ]`
+
       `} ]`
+
     `}`
+
   `}`
+
 `}`
 
