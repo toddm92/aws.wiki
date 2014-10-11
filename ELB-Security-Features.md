@@ -1,10 +1,10 @@
-## Purpose
+### Purpose
 
 Capture the latest Elastic Load Balancing security standards and document new features.
 
-## Security Enhancements
+### Security Enhancements
 
-### Perfect Forward Secrecy
+**Perfect Forward Secrecy**
 
 This security feature uses a derived session key to provide additional safeguards against the eavesdropping of encrypted data. This prevents the decoding of captured data, even if the secret long-term key is compromised.
 
@@ -34,3 +34,58 @@ Elliptic Curve Cryptography (ECDHE) cipher suites. Most major browsers now suppo
 
 `{ "Name" : "ECDHE-ECDSA-AES256-SHA",        "Value" : "true" }`
 
+**Server Order Preference**
+
+When establishing a secure connection, the server and client must agree on a common cipher suite from a prioritized list of ciphers that they both support.  The load balancer will select a cipher suite based on the server’s prioritization of cipher suites rather than the client’s.
+
+`{ "Name" : "Server-Defined-Cipher-Order",    "Value" : "true" }`
+
+**Disable Deprecated SSL Ciphers**
+
+`{ "Name" : "RC2-CBC-MD5", "Value"                    : "false" },`
+
+`{ "Name" : "PSK-AES256-CBC-SHA", "Value"             : "false" },`
+
+`{ "Name" : "PSK-3DES-EDE-CBC-SHA", "Value"           : "false" },`
+
+`{ "Name" : "KRB5-DES-CBC3-SHA", "Value"              : "false" },`
+
+`{ "Name" : "KRB5-DES-CBC3-MD5", "Value"              : "false" },`
+
+`{ "Name" : "PSK-AES128-CBC-SHA", "Value"             : "false" },`
+
+`{ "Name" : "PSK-RC4-SHA", "Value"                    : "false" },`
+
+`{ "Name" : "KRB5-RC4-SHA", "Value"                   : "false" },`
+
+`{ "Name" : "KRB5-RC4-MD5", "Value"                   : "false" },`
+
+`{ "Name" : "KRB5-DES-CBC-SHA", "Value"               : "false" },`
+
+`{ "Name" : "KRB5-DES-CBC-MD5", "Value"               : "false" },`
+
+`{ "Name" : "EXP-EDH-RSA-DES-CBC-SHA", "Value"        : "false" },`
+
+`{ "Name" : "EXP-EDH-DSS-DES-CBC-SHA", "Value"        : "false" },`
+
+`{ "Name" : "EXP-ADH-DES-CBC-SHA", "Value"            : "false" },`
+
+`{ "Name" : "EXP-DES-CBC-SHA", "Value"                : "false" },`
+
+`{ "Name" : "EXP-RC2-CBC-MD5", "Value"                : "false" },`
+
+`{ "Name" : "EXP-KRB5-RC2-CBC-SHA", "Value"           : "false" },`
+
+`{ "Name" : "EXP-KRB5-DES-CBC-SHA", "Value"           : "false" },`
+
+`{ "Name" : "EXP-KRB5-RC2-CBC-MD5", "Value"           : "false" },`
+
+`{ "Name" : "EXP-KRB5-DES-CBC-MD5", "Value"           : "false" },`
+
+`{ "Name" : "EXP-ADH-RC4-MD5", "Value"                : "false" },`
+
+`{ "Name" : "EXP-RC4-MD5", "Value"                    : "false" },`
+
+`{ "Name" : "EXP-KRB5-RC4-SHA", "Value"               : "false" },`
+
+`{ "Name" : "EXP-KRB5-RC4-MD5", "Value"               : "false" }`
