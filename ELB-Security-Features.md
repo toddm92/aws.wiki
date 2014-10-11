@@ -42,7 +42,7 @@ When establishing a secure connection, the server and client must agree on a com
 `{ "Name" : "Server-Defined-Cipher-Order",    "Value" : "true" }`
 
 
-**Disable Deprecated SSL Ciphers**
+**Deprecated SSL Ciphers**
 
 `{ "Name" : "RC2-CBC-MD5", "Value"                    : "false" },`
 
@@ -114,3 +114,27 @@ Connection draining ensures that the load balancer completes serving all in-flig
 **Setting up Access Logging**
 
 Creating the S3 bucket and policy to store the load balancer access logs.  CloudFormation generates a unique physicalID and uses that ID for the bucket name.  The bucket name produced will look similar to this: <template-name>-s3loggingbucket-12345678.
+
+"S3LoggingBucket": {
+  "Type" : "AWS::S3::Bucket"
+},
+ 
+"S3LoggingBucketPolicy": {
+  "Type" : "AWS::S3::BucketPolicy",
+  "Properties" : {
+    "Bucket"                : { "Ref" : "S3LoggingBucket" },
+    "PolicyDocument" : {
+      "Version"             : "2008-10-17",
+      "Statement"           : [ {
+        "Effect"            : "Allow",
+        "Resource" : {
+          "Fn::Join" : [ "", [ "arn:aws:s3:::", { "Ref": "S3LoggingBucket" }, "/AWSLogs/", { "Ref": "AWS::AccountId" }, "/*" ] ]
+        },
+        "Principal"         : { "AWS": "*" },
+        "Action"            : [ "s3:PutObject" ]
+      } ]
+    }
+  }
+
+}
+
