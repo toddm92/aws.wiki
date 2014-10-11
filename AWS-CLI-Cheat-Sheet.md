@@ -90,6 +90,8 @@
 
 `aws elb describe-load-balancers --load-balancer-names <lb-name>`
 
+`aws elb describe-load-balancer-attributes --load-balancer-name <lb-name>`
+
 **Registering and removing instances**
 
 `aws elb register-instances-with-load-balancer --load-balancer-name <lb-name> --instances <instance-id>`
