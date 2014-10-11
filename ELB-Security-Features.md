@@ -115,8 +115,8 @@ Connection draining ensures that the load balancer completes serving all in-flig
 
 Creating the S3 bucket and policy to store the load balancer access logs.  CloudFormation generates a unique physicalID and uses that ID for the bucket name.  The bucket name produced will look similar to this: <template-name>-s3loggingbucket-12345678.
 
-`"S3LoggingBucket": {`
-  `"Type" : "AWS::S3::Bucket"`
+`"S3LoggingBucket": {\n`
+  `"Type" : "AWS::S3::Bucket"\n`
 `},`
 
 `"S3LoggingBucketPolicy": {`
