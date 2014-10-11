@@ -10,30 +10,20 @@ This security feature uses a derived session key to provide additional safeguard
 
 Elliptic Curve Cryptography (ECDHE) cipher suites. Most major browsers now support these newer and more secure cipher suites.
 
-`{ "Name" : "ECDHE-ECDSA-AES128-GCM-SHA256", "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES128-GCM-SHA256",   "Value" : "true" },`
-
-`{ "Name" : "ECDHE-ECDSA-AES128-SHA256",     "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES128-SHA256",       "Value" : "true" },`
-
-`{ "Name" : "ECDHE-ECDSA-AES128-SHA",        "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES128-SHA",          "Value" : "true" },`
-
-`{ "Name" : "ECDHE-ECDSA-AES256-GCM-SHA384", "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES256-GCM-SHA384",   "Value" : "true" },`
-
-`{ "Name" : "ECDHE-ECDSA-AES256-SHA384",     "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES256-SHA384",       "Value" : "true" },`
-
-`{ "Name" : "ECDHE-RSA-AES256-SHA",          "Value" : "true" },`
-
-`{ "Name" : "ECDHE-ECDSA-AES256-SHA",        "Value" : "true" }`
-
+<pre><code>
+{ "Name" : "ECDHE-ECDSA-AES128-GCM-SHA256", "Value" : "true" },
+{ "Name" : "ECDHE-RSA-AES128-GCM-SHA256", "Value"   : "true" },
+{ "Name" : "ECDHE-ECDSA-AES128-SHA256", "Value"     : "true" },
+{ "Name" : "ECDHE-RSA-AES128-SHA256", "Value"       : "true" },
+{ "Name" : "ECDHE-ECDSA-AES128-SHA", "Value"        : "true" },
+{ "Name" : "ECDHE-RSA-AES128-SHA", "Value"          : "true" },
+{ "Name" : "ECDHE-ECDSA-AES256-GCM-SHA384", "Value" : "true" },
+{ "Name" : "ECDHE-RSA-AES256-GCM-SHA384", "Value"   : "true" },
+{ "Name" : "ECDHE-ECDSA-AES256-SHA384", "Value"     : "true" },
+{ "Name" : "ECDHE-RSA-AES256-SHA384", "Value"       : "true" },
+{ "Name" : "ECDHE-RSA-AES256-SHA", "Value"          : "true" },
+{ "Name" : "ECDHE-ECDSA-AES256-SHA", "Value"        : "true" }
+</code></pre>
 
 **Server Order Preference**
 
