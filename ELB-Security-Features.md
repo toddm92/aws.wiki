@@ -70,7 +70,7 @@ When establishing a secure connection, the server and client must agree on a com
 The load balancer routes traffic to the back-end instances across all Availability Zones.
 
 <pre><code>
-"CrossZone"             : "true"
+"CrossZone"                 : "true"
 </code></pre>
 
 
@@ -80,8 +80,8 @@ Connection draining ensures that the load balancer completes serving all in-flig
 
 <pre><code>
 "ConnectionDrainingPolicy": {
-  "Enabled"             : "true",
-  "Timeout"             : "60"
+  "Enabled"                 : "true",
+  "Timeout"                 : "60"
 }
 </code></pre>
 
@@ -118,9 +118,9 @@ Enabling the access logging policy.
 
 <pre><code>
 "AccessLoggingPolicy" : { 
-  "S3BucketName"        : { "Ref" : "S3LoggingBucket" }, 
-  "Enabled"             : "true", 
-  "EmitInterval"        : "60" 
+  "S3BucketName"            : { "Ref" : "S3LoggingBucket" }, 
+  "Enabled"                 : "true", 
+  "EmitInterval"            : "60" 
 },
 </code></pre>
 
