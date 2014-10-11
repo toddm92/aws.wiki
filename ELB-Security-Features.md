@@ -123,3 +123,5 @@ Enabling the access logging policy.
   "EmitInterval"        : "60" 
 },
 </code></pre>
+
+[Full ELB template](https://github.com/toddm92/aws/blob/master/templates/cfn/elb-template.json)
