@@ -106,11 +106,8 @@ The load balancer routes traffic to the back-end instances across all Availabili
 Connection draining ensures that the load balancer completes serving all in-flight requests made to a registered instance when the instance is deregistered or becomes unhealthy.
 
 `"ConnectionDrainingPolicy": {
-
   "Enabled"             : "true",
-
   "Timeout"             : "60"
-
 }`
 
 
