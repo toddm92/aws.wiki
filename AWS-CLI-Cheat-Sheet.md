@@ -91,6 +91,7 @@
 `aws elb describe-load-balancers --load-balancer-names <lb-name>`
 
 `aws elb describe-load-balancer-attributes --load-balancer-name <lb-name>`
+`aws elb describe-load-balancer-policies --policy-names [ <policy-name> | ELBSecurityPolicy-2014-10 ]`
 
 **Registering and removing instances**
 
