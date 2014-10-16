@@ -63,13 +63,12 @@ When establishing a secure connection, the server and client must agree on a com
 { "Name" : "EXP-KRB5-RC4-MD5", "Value"              : "false" }
 </code></pre>
 
-**POODLE**
+**POODLE (disabling SSLv3)**
 
 POODLE stands for Padding Oracle On Downgraded Legacy Encryption. This vulnerability allows a man-in-the-middle attacker to decrypt ciphertext using a padding oracle side-channel attack.  POODLE affects older standards of encryption, specifically Secure Socket Layer (SSL) version 3.0. It does not affect the newer encryption mechansim known as Transport Layer Security (TLS).
 
 <pre><code>
-{ "Name" : "Protocol-SSLv3",
- "Value" : "false" `}
+{ "Name" : "Protocol-SSLv3", "Value"                : "false" `}
 </code></pre>
 
 
