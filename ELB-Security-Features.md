@@ -71,7 +71,7 @@ POODLE stands for Padding Oracle On Downgraded Legacy Encryption. This vulnerabi
 { "Name" : "Protocol-SSLv3", "Value"                : "false" `}
 </code></pre>
 
-Checking vulnerability..
+Checking for the vulnerability.
 
 <pre><code>
 #!/bin/bash
