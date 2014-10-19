@@ -18,14 +18,20 @@ Building a new VPC using the AWS command line interface.  This example VPC will 
 
 `aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.0.0/24 --availability-zone us-east-1a`
 
-`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.1.0/24 --availability-zone us-east-1d`
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.1.0/24 --availability-zone us-east-1b`
 
 `aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.2.0/24 --availability-zone us-east-1a`
 
-`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.3.0/24 --availability-zone us-east-1d`
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.3.0/24 --availability-zone us-east-1b`
 
 **Creating a route table and populating it with a default route**
 
 `aws ec2 create-route-table --vpc-id <vpc.id>`
 
 `aws ec2 create-route --route-table-id <rtb.id> --destination-cidr-block 0.0.0.0/0 --gateway-id <igw.id>`
+
+**Associating the route table with our two public subnets**
+
+`aws ec2 associate-route-table --subnet-id <subnet.id> --route-table-id <rtb.id>`
+
+`aws ec2 associate-route-table --subnet-id <subnet.id> --route-table-id <rtb.id>`
