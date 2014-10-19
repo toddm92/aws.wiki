@@ -1,4 +1,4 @@
-Building a new VPC using the AWS command line interface.  This VPC will consist of four subnets; two public and two private, in two availability zones for redundancy.  Once completed, we’ll have the foundation in which to deploy other AWS resources.
+Building a new VPC using the AWS command line interface.  This example VPC will consist of four subnets; two public and two private, in two availability zones for redundancy.  Once completed, we’ll have the foundation in which to deploy other AWS resources.
 
 **Creating the VPC**
 
