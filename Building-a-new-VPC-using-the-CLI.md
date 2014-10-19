@@ -5,3 +5,10 @@ Creating the VPC.
 `aws ec2 modify-vpc-attribute --vpc-id <vpc.id> --enable-dns-support`
 
 `aws ec2 modify-vpc-attribute --vpc-id <vpc.id> --enable-dns-hostnames`
+
+Creating an internet gateway (igw)
+
+`aws ec2 create-internet-gateway`
+
+`aws ec2 attach-internet-gateway --internet-gateway-id <igw.id> --vpc-id <vpc.id>`
+
