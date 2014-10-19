@@ -35,3 +35,5 @@ Building a new VPC using the AWS command line interface.  This example VPC will 
 `aws ec2 associate-route-table --subnet-id <subnet.id> --route-table-id <rtb.id>`
 
 `aws ec2 associate-route-table --subnet-id <subnet.id> --route-table-id <rtb.id>`
+
+...
