@@ -44,4 +44,6 @@ Build a new VPC using the AWS command line interface.  In this example, the VPC 
 
 `aws ec2 create-network-acl-entry --network-acl-id <acl.id> --rule-number 100 --protocol -1 --rule-action permit --cidr-block 0.0.0.0/0 --egress`
 
+`aws ec2 replace-network-acl-association --association-id <aclassoc.id> --network-acl-id <acl.id>`
+
 ...
