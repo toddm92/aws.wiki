@@ -36,4 +36,8 @@ Build a new VPC using the AWS command line interface.  In this example, the VPC 
 
 `aws ec2 associate-route-table --subnet-id <subnet.id> --route-table-id <rtb.id>`
 
+**Creating a Network ACL**
+
+`aws ec2 create-network-acl --vpc-id <vpc.id>`
+
 ...
