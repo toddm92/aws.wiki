@@ -14,3 +14,12 @@ Building a new VPC using the AWS command line interface.  This VPC will consist 
 
 `aws ec2 attach-internet-gateway --internet-gateway-id <igw.id> --vpc-id <vpc.id>`
 
+**Creating four VPC subnets** (in the N. Virginia region)
+
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.0.0/24 --availability-zone us-east-1a`
+
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.1.0/24 --availability-zone us-east-1d`
+
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.2.0/24 --availability-zone us-east-1a`
+
+`aws ec2 create-subnet --vpc-id <vpc.id> --cidr-block 10.10.3.0/24 --availability-zone us-east-1d`
