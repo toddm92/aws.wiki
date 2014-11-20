@@ -1,6 +1,6 @@
 ### S3
 
-** Bucket location **
+**Bucket location**
 
 `aws s3api get-bucket-location --bucket sharedcloud-central-cloudtrail-logs-uw1`
 
