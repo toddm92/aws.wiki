@@ -1,6 +1,7 @@
 ### S3
 
 ** Bucket location **
+
 `aws s3api get-bucket-location --bucket sharedcloud-central-cloudtrail-logs-uw1`
 
 ### CloudFormation
