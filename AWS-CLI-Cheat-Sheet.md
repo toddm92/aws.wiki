@@ -72,6 +72,9 @@
 
 `aws ec2 describe-security-groups --group-names <group-name>`
 
+**Checking the enhanced networking attribute**
+
+`aws ec2 describe-instance-attribute --instance-id <instance-id> --attribute sriovNetSupport`
 
 ***
 
