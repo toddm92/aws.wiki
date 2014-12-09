@@ -10,23 +10,23 @@ _Subdomain:     sub.mydomain.com._
 
 Creating the subdomain
 
-<nl>
+<ol>
 <li> In the Amazon Route 53 console, click Create Hosted Zone.
 <li> In the right pane, enter the domain name; sub.mydomain.com and an optional comment.
 <li> Take note of the name servers assigned to the new subdomain.
 <li> Below the right pane, click Create.
-</nl>
+</ol>
 
 From the parent domain
 
-<nl>
+<ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
 <li> In the right pane, enter the subdomain name; sub.mydomain.com.  Type should be NS.
 <li> In the value field, use the name servers from step 3 above.
 <li> Below the right pane, click Create.
 <li> Done!
-</nl>
+</ol>
 
 **Create a new public hosted subdomain.**
 
