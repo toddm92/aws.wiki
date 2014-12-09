@@ -75,4 +75,4 @@ r53 batch template file:
 }
 </pre>
 
-Note: Substitute Name and the Resource Records Values with your own.
+Note: Substitute ResourceRecordSet {Name} and the Resource Records {Values} with your own.
