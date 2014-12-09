@@ -13,8 +13,8 @@ Create a new subdomain zone...
 
 <ol>
 <li> In the Amazon Route 53 console, click Create Hosted Zone.
-<li> In the right pane, enter the domain name; sub.mydomain.com and an optional comment.
-<li> Take note of the name servers assigned to the new subdomain.
+<li> In the right pane, enter the domain name; _sub.mydomain.com_ and an optional comment.
+<li> Take note of the name servers assigned to the new zone.
 <li> Below the right pane, click Create.
 </ol>
 
@@ -23,7 +23,7 @@ From the parent domain...
 <ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
-<li> In the right pane, enter the subdomain name; sub.mydomain.com.  Type should be NS.
+<li> In the right pane, enter the subdomain name; _sub.mydomain.com_.  Type should be NS.
 <li> In the value field, use the name servers from step 3 above.
 <li> Below the right pane, click Create.
 <li> Done!
