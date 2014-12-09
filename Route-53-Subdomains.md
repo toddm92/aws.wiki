@@ -75,7 +75,7 @@ r53 NS batch template file:
 }
 </pre>
 
-Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own.
+_Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own._
 
 Checking the status of your changes...
 
