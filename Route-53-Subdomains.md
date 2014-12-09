@@ -77,6 +77,10 @@ r53 NS batch template file:
 
 Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own.
 
+Checking the status of your changes...
+
+`aws route53 get-change --id <change-id>`
+
 
 ***
 
