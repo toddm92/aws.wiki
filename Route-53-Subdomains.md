@@ -44,7 +44,7 @@ Create a new NS record in the parent domain...
 
 `aws route53 change-resource-record-sets --hosted-zone-id <parent-zone-id> --change-batch file://r53-ns-batch.json`
 
-r53 NS batch template file:
+r53 NS batch file template:
 <pre>
 {
   "Comment": "Create a subdomain NS record in the parent domain",
@@ -90,7 +90,7 @@ Checking the status of your changes...
 
 `aws route53 change-resource-record-sets --hosted-zone-id <zone-id> --change-batch file://r53-a-batch.json`
 
-r53 A batch template file:
+r53 A batch file template:
 <pre>
 {
   "Comment": "Create a batch of A record sets",
