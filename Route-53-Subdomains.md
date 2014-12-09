@@ -24,7 +24,7 @@ From the parent domain...
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
 <li> In the right pane, enter the zone name; <i>sub.mydomain.com</i>.  Type should be NS.
-<li> In the value field, use the name servers from step 4 above.
+<li> In the value field, enter the name servers from the last step above.
 <li> Below the right pane, click Create.
 <li> Done!
 </ol>
