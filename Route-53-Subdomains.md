@@ -77,6 +77,8 @@ r53 NS batch template file:
 
 _Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own._
 
+Creating a new hosted zone and changing resource record sets take time to propagate to the Amazon Route 53 DNS servers.
+
 Checking the status of your changes...
 
 `aws route53 get-change --id <change-id>`
