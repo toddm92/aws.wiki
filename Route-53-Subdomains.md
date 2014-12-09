@@ -9,7 +9,7 @@ Subdomain:     sub.mydomain.com.
 
 **Summary Steps (From the AWS Console)**
 
-Creating a new subdomain zone...
+Create a new subdomain zone...
 
 <ol>
 <li> In the Amazon Route 53 console, click Create Hosted Zone.
@@ -57,16 +57,16 @@ r53 batch template file:
         "TTL": 300,
         "ResourceRecords": [
           {
-            "Value": "\<ns-1\>"
+            "Value": "ns-1"
           },
           {
-            "Value": "<ns-2>"
+            "Value": "ns-2"
           },
           {
-            "Value": "<ns-3>"
+            "Value": "ns-3"
           },
           {
-            "Value": "<ns-4>"
+            "Value": "ns-4"
           }
         ]
       }
