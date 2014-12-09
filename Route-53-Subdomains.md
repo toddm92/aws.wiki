@@ -30,6 +30,7 @@ From the parent domain...
 </ol>
 
 
+
 ***
 
 **Using the AWS CLI**
@@ -82,6 +83,7 @@ Creating a new hosted zone and changing resource record sets take time to propag
 Checking the status of your changes...
 
 `aws route53 get-change --id <change-id>`
+
 
 
 ***
