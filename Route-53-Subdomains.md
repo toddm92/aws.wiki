@@ -57,16 +57,16 @@ r53 batch template file:
         "TTL": 300,
         "ResourceRecords": [
           {
-            "Value": "<ns1.co.uk>"
+            "Value": "<ns-1>"
           },
           {
-            "Value": "<ns2.org>"
+            "Value": "<ns-2>"
           },
           {
-            "Value": "<ns3.com>"
+            "Value": "<ns-3>"
           },
           {
-            "Value": "<ns4.net>"
+            "Value": "<ns-4>"
           }
         ]
       }
