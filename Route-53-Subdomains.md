@@ -20,7 +20,7 @@ Create a new subdomain zone...
 
 From the parent domain...
 
-(Note: The parent domain and subdomain don't necessarily need to be located in the same AWS account.)
+_**Note:** The parent domain and subdomain don't necessarily need to be located in the same AWS account._
 
 <ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
@@ -78,7 +78,7 @@ r53 NS batch file template:
 }
 </pre>
 
-_Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own._
+_**Note:** Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own._
 
 Creating a new hosted zone and changing resource record sets take time to propagate to the Amazon Route 53 DNS servers.
 
