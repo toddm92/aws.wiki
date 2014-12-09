@@ -38,7 +38,7 @@ Create a new subdomain zone...
 
 `aws route53 create-hosted-zone --name sub.mydomain.com. --caller-reference mysubdomain`
 
-Take note of the name servers from the JSON output delegated to the new zone..  You'll need them in the next step to create a NS record in the parent domain.
+Take note of the name servers from the JSON output delegated to the new zone.  You'll need them in the next step to create a NS record in the parent domain.
 
 Create a new NS record in the parent domain...
 
