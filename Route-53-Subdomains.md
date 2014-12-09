@@ -23,7 +23,7 @@ From the parent domain...
 <ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
-<li> In the right pane, enter the subdomain name; <i>sub.mydomain.com</i>.  Type should be NS.
+<li> In the right pane, enter the zone name; <i>sub.mydomain.com</i>.  Type should be NS.
 <li> In the value field, use the name servers from step 3 above.
 <li> Below the right pane, click Create.
 <li> Done!
@@ -57,16 +57,16 @@ r53 batch template file:
         "TTL": 300,
         "ResourceRecords": [
           {
-            "Value": "ns-1"
+            "Value": "ns-1864.awsdns-41.co.uk"
           },
           {
-            "Value": "ns-2"
+            "Value": "ns-1254.awsdns-28.org"
           },
           {
-            "Value": "ns-3"
+            "Value": "ns-467.awsdns-58.com"
           },
           {
-            "Value": "ns-4"
+            "Value": "ns-638.awsdns-15.net"
           }
         ]
       }
