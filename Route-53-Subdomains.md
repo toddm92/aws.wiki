@@ -1,9 +1,8 @@
 ### Creating a R53 Subdomain
 
 _Used in the examples:_
-
-_Parent domain: mydomain.com._
-_Subdomain:     sub.mydomain.com._
+_Parent domain: **mydomain.com**._
+_Subdomain:     **sub.mydomain.com**._
 
 
 **Summary (From the AWS Console)**
