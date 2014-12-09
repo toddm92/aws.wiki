@@ -13,7 +13,7 @@ Create a new subdomain zone...
 
 <ol>
 <li> In the Amazon Route 53 console, click Create Hosted Zone.
-<li> In the right pane, enter the domain name; <i>sub.mydomain.com</i> and an optional comment.
+<li> In the right pane, enter the domain name; <i>sub.mydomain.com</i> and a comment (optional).
 <li> Below the right pane, click Create.
 <li> Take note of the name servers assigned to the new zone.
 </ol>
