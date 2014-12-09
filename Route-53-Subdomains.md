@@ -113,7 +113,8 @@ Populating a zone with basic record sets...
           }
         ]
       }
-    }
+    },
+    ...
   ]
 }
 </pre>
