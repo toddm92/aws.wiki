@@ -3,8 +3,8 @@
 _Used in the examples:_
 
 <pre>
-Parent domain: **mydomain.com**.
-Subdomain:     **sub.mydomain.com**.
+Parent domain: mydomain.com.
+Subdomain:     sub.mydomain.com.
 </pre>
 
 **Summary (From the AWS Console)**
