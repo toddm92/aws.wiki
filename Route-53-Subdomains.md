@@ -20,7 +20,7 @@ Create a new subdomain zone...
 
 From the parent domain...
 
-_**Note:** The parent domain and subdomain don't necessarily need to be located in the same AWS account._
+_**Note:** The parent domain and subdomain can live in the same AWS account, or in different accounts._
 
 <ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
