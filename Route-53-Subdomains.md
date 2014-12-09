@@ -14,8 +14,8 @@ Create a new subdomain zone...
 <ol>
 <li> In the Amazon Route 53 console, click Create Hosted Zone.
 <li> In the right pane, enter the domain name; <i>sub.mydomain.com</i> and an optional comment.
-<li> Take note of the name servers assigned to the new zone.
 <li> Below the right pane, click Create.
+<li> Take note of the name servers assigned to the new zone.
 </ol>
 
 From the parent domain...
@@ -24,7 +24,7 @@ From the parent domain...
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
 <li> In the right pane, enter the zone name; <i>sub.mydomain.com</i>.  Type should be NS.
-<li> In the value field, use the name servers from step 3 above.
+<li> In the value field, use the name servers from step 4 above.
 <li> Below the right pane, click Create.
 <li> Done!
 </ol>
@@ -42,9 +42,9 @@ Take note of the name servers from the JSON output delegated to the new zone..  
 
 Create a new NS record in the parent domain...
 
-`aws route53 change-resource-record-sets --hosted-zone-id <parent-zone-id> --change-batch file://r53-batch.json`
+`aws route53 change-resource-record-sets --hosted-zone-id <parent-zone-id> --change-batch file://r53-ns-batch.json`
 
-r53 batch template file:
+r53 NS batch template file:
 <pre>
 {
   "Comment": "Create a subdomain NS record in the parent domain",
@@ -75,4 +75,45 @@ r53 batch template file:
 }
 </pre>
 
-Note: Substitute ResourceRecordSet {Name} and the Resource Records {Values} with your own.
+Note: Substitute ResourceRecordSet {Name} and the ResourceRecords {Values} with your own.
+
+
+***
+
+Populating a zone with basic record sets...
+
+`aws route53 change-resource-record-sets --hosted-zone-id <zone-id> --change-batch file://r53-a-batch.json`
+
+<pre>
+{
+  "Comment": "Create a batch of A record sets",
+  "Changes": [
+    {
+      "Action": "CREATE",
+      "ResourceRecordSet": {
+        "Name": "host1.sub.mydomain.com",
+        "Type": "A",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "10.79.3.1"
+          }
+        ]
+      }
+    },
+    {
+      "Action": "CREATE",
+      "ResourceRecordSet": {
+        "Name": "host2.sub.mydomain.com",
+        "Type": "A",
+        "TTL": 300,
+        "ResourceRecords": [
+          {
+            "Value": "10.79.3.2"
+          }
+        ]
+      }
+    }
+  ]
+}
+</pre>
