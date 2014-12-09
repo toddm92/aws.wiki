@@ -20,10 +20,13 @@ Create a new subdomain zone...
 
 From the parent domain...
 
+(Note: The parent domain and subdomain don't necessarily need to be located in the same AWS account.)
+
 <ol>
 <li> In the AWS Route 53 console, click Go to Record Sets.
 <li> Click Create Record Set.
-<li> In the right pane, enter the zone name; <i>sub.mydomain.com</i>.  Type should be NS.
+<li> In the right pane, enter the zone name; <i>sub.mydomain.com</i>.
+<li> The type should be NS.
 <li> In the value field, enter the name servers from the last step above.
 <li> Below the right pane, click Create.
 <li> Done!
