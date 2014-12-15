@@ -4,6 +4,12 @@
 
 `aws s3api get-bucket-location --bucket <bucket-name>`
 
+### Autoscaling
+
+**Describe autoscale group details and member instances**
+
+`aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names <as-group-name>`
+
 ### CloudFormation
 
 **Template validation**
