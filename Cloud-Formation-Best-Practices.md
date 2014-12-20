@@ -16,11 +16,11 @@ Using parameter constraints.
 
 <pre><code>
 "OwnerService"                  : {
-  "Type"	                : "String",
-  "Default"	                : "eng",
+  "Type"                        : "String",
+  "Default"                     : "eng",
   "Description"                 : "Owner or service name.",
-  "AllowedPattern"	        : "[-a-z0-9]*",
-  "ConstraintDescription"	: "Must be lowercase, no spaces, dashes ok."
+  "AllowedPattern"              : "[-a-z0-9]*",
+  "ConstraintDescription"       : "Must be lowercase, no spaces, dashes ok."
 }
 </code></pre>
 
