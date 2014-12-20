@@ -45,7 +45,7 @@ UserKeys" : {
 
 ### Use NoEcho to hide sensitive data
 
-Your sensitive information will not be displayed.
+Sensitive information such as usernames and passwords will not be displayed.
 
 _**Note:** NoEcho is set to false by default._
 
