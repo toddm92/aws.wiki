@@ -34,7 +34,7 @@ Parameter constraints can help catch invalid values before launching a stack.
 
 ### Use AWS-specific parameter types
 
-The following lists the existing key pair names that are available in the region where you're launching the stack.
+The following will list all the existing key pair names that are available in the region where you're launching the stack.
 
 <pre><code>
 UserKeys" : {
