@@ -18,7 +18,7 @@ Using parameter constraints.
 "OwnerService"                  : {
   "Type"	                : "String",
   "Default"	                : "eng",
-  "Description"	                : "Owner or service name.",
+  "Description"                 : "Owner or service name.",
   "AllowedPattern"	        : "[-a-z0-9]*",
   "ConstraintDescription"	: "Must be lowercase, no spaces, dashes ok."
 }
