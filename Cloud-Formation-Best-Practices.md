@@ -15,17 +15,22 @@ Parameter constraints can help catch invalid values before creating a stack.
 Using parameter constraints.
 
 <pre><code>
-"InstanceType" : {
-  "Type" : "String",
-  "Default" : "m3.medium",
-  "AllowedValues" : ["t2.micro", "m3.medium", "m3.large", "m3.xlarge"],
-  "Description" : "Instance size."
-},
-"UserAMI" : {
-  "Type" : "String",
-  "Default" : "ami-044a2f6d",
-  "AllowedPattern" : "ami-[a-z0-9]*",
-  "Description" : "Your instance image."
+"OwnerService"                  : {
+  "Type"	                : "String",
+  "Default"	                : "eng",
+  "Description"	                : "Owner or service name.",
+  "AllowedPattern"	        : "[-a-z0-9]*",
+  "ConstraintDescription"	: "Must be lowercase, no spaces, dashes ok."
+}
+</code></pre>
+
+<pre><code>
+"BastionCount" : {
+  "Type"                        : "Number",
+  "Default"                     : "1",
+  "MinValue"                    : "0",
+  "MaxValue"                    : "1",
+  "Description"                 : "Enter '1' to launch a bastion host, or '0' to terminate."
 },
 </code></pre>
 
@@ -33,8 +38,8 @@ Using AWS-specific parameter types.
 
 <pre><code>
 UserKeys" : {
-  "Type" : "AWS::EC2::KeyPair::KeyName",
-  "Description" : "Your instance key pair name."
+  "Type"                        : "AWS::EC2::KeyPair::KeyName",
+  "Description"                 : "Your instance key pair name."
 },
 </code></pre>
 
@@ -46,11 +51,11 @@ UserKeys" : {
 Your sensitive information will not be displayed.
 
 <pre><code>
-"DBPassword": {
-  "NoEcho": "true",
-  "Description" : "Master password",
-  "Type": "String",
-  "MinLength": "8",
-  "MaxLength": "16"
+"DBPassword" : {
+  "NoEcho"                      : "true",
+  "Description"                 : "Master password",
+  "Type"                        : "String",
+  "MinLength"                   : "8",
+  "MaxLength"                   : "16"
 }
 </code></pre>
