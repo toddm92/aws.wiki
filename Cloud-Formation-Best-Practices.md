@@ -6,6 +6,10 @@ Validating your templates will help catch syntax and dependency issues before us
 
 `aws cloudformation validate-template --template-body file://myCFN.template.json`
 
+
+***
+
+
 * **Use parameter constraints and AWS-specific parameter types**
 
 Parameter constraints can help catch invalid values before creating a stack.
@@ -35,3 +39,7 @@ cUserKeys" : {
   "Description" : "Your instance key pair name."
 },
 </code></pre>
+
+
+***
+
