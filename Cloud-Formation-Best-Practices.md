@@ -8,6 +8,8 @@ Validating your templates will help catch syntax and dependency issues before yo
 
 **Use parameter constraints and AWS-specific parameter types**
 
+Parameter constraints
+
 <pre><code>
 "aInstanceType" : {
   "Type" : "String",
@@ -22,6 +24,8 @@ Validating your templates will help catch syntax and dependency issues before yo
   "Description" : "Your instance image."
 },
 </code></pre>
+
+AWS-specific parameter types
 
 <pre><code>
 cUserKeys" : {
