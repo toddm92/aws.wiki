@@ -1,6 +1,7 @@
 <center>
 ### AWS CloudFormation Goodies
 </center>
+
 ### Validate your templates
 
 Validating your templates will help catch syntax and dependency issues before using them.
