@@ -88,6 +88,8 @@ The following policy prevents the replacement of our NAT server instances during
 
 ### Control stack access with IAM
 
+The following prevents an IAM user assigned this policy from updating or deleting stacks with "VPC" in the stack name.
+
 <pre><code>
 {
   "Version" : "2012-10-17",
