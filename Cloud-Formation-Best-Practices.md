@@ -1,14 +1,14 @@
 ### CloudFormation Tips
 
-* **Validate your templates.**
+* **Validate your templates**
 
 Validating your templates will help catch syntax and dependency issues before you use them.
 
 `aws cloudformation validate-template --template-body file://myCFN.template.json`
 
-* **Use parameter constraints and AWS-specific parameter types.**
+* **Use parameter constraints and AWS-specific parameter types**
 
-Parameter constraints
+Using parameter constraints.
 
 <pre><code>
 "aInstanceType" : {
@@ -25,7 +25,7 @@ Parameter constraints
 },
 </code></pre>
 
-AWS-specific parameter types
+Using AWS-specific parameter types.
 
 <pre><code>
 cUserKeys" : {
