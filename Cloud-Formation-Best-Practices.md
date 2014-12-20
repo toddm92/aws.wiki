@@ -10,7 +10,7 @@ Validating your templates will help catch syntax and dependency issues before us
 
 ### Use parameter constraints and AWS-specific parameter types
 
-Parameter constraints can help catch invalid values before creating a stack.
+Parameter constraints can help catch invalid values before launching a stack.
 
 Using parameter constraints.
 
@@ -49,6 +49,8 @@ UserKeys" : {
 ### Use NoEcho to protect sensitive data
 
 Your sensitive information will not be displayed.
+
+_**Note:** NoEcho is set to false by default._
 
 <pre><code>
 "DBPassword" : {
