@@ -4,9 +4,7 @@ Validating your templates will help catch syntax and dependency issues before us
 
 `aws cloudformation validate-template --template-body file://myCFN.template.json`
 
-
 ***
-
 
 ### Use parameter constraints and AWS-specific parameter types
 
@@ -43,7 +41,6 @@ UserKeys" : {
 },
 </code></pre>
 
-
 ***
 
 ### Use NoEcho to protect sensitive data
@@ -61,3 +58,9 @@ _**Note:** NoEcho is set to false by default._
   "MaxLength"                   : "16"
 }
 </code></pre>
+
+***
+
+### Log CloudFormation API calls with CloudTrail
+
+Enable CloudTrail in all regions. CloudTrail is a service that captures API calls. Using the information collected in CloudTrail, you can determine what request was made to CloudFormation.
