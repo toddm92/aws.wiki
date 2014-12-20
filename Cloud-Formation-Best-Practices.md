@@ -43,7 +43,7 @@ UserKeys" : {
 
 ***
 
-### Use NoEcho to protect sensitive data
+### Use NoEcho to hide sensitive data
 
 Your sensitive information will not be displayed.
 
