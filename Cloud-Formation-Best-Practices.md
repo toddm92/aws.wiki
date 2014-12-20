@@ -86,6 +86,14 @@ The following policy prevents the replacement of our NAT server instances during
 
 ***
 
+### Verify service limits
+
+Check resources quotas via the Trusted Advisor >> Performance >> Service Limits
+
+[AWS Service Limits](http://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html)
+
+***
+
 ### Log CloudFormation API calls with CloudTrail
 
 Enable CloudTrail in all regions. CloudTrail is a service that captures API calls. Using the information collected in CloudTrail, you can determine what request was made to CloudFormation.
