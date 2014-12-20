@@ -86,6 +86,33 @@ The following policy prevents the replacement of our NAT server instances during
 
 ***
 
+Control access with IAM
+
+<pre><code>
+{
+  "Version" : "2012-10-17",
+  "Statement" : [
+    {
+      "Action" : [
+      "cloudformation:*"
+      ],
+      "Effect" : "Allow",
+      "Resource" : "*"
+    },
+    {
+      "Action" : [
+      "cloudformation:DeleteStack",
+      "cloudformation:UpdateStack"
+      ],
+      "Effect" : "Deny",
+      "Resource" : "arn:aws:cloudformation:us-west-2:XXXXXXXX2745:stack/*VPC*"
+    }
+  ]
+}
+</code></pre>
+
+***
+
 ### Verify service limits
 
 Check resources quotas via the Trusted Advisor >> Performance >> Service Limits
