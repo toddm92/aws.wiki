@@ -63,7 +63,7 @@ _**Note:** NoEcho is set to false by default._
 
 ### Use stack policies to protect critical resources
 
-The following policy prevents the replacement of our NAT server instances during a stack update.
+The policy below prevents the replacement of our NAT server instances during a stack update.
 
 <pre><code>
 {
