@@ -86,7 +86,7 @@ The following policy prevents the replacement of our NAT server instances during
 
 ***
 
-Control access with IAM
+### Control access with IAM
 
 <pre><code>
 {
