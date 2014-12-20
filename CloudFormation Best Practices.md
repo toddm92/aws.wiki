@@ -6,7 +6,7 @@ Validating your templates will help catch syntax and dependency issues before us
 
 ***
 
-### Use parameter constraints when possible
+### Use parameter constraints where possible
 
 Parameter constraints can help catch invalid values before launching a stack.
 
