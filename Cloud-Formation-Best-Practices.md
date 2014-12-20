@@ -1,0 +1,31 @@
+### CloudFormation Tips
+
+**Validate your templates**
+
+Validating your templates will help catch syntax and dependency issues before you use them.
+
+`aws cloudformation validate-template --template-body file://myCFN.template.json`
+
+**Use parameter constraints and AWS-specific parameter types**
+
+<pre><code>
+"aInstanceType" : {
+  "Type" : "String",
+  "Default" : "m3.medium",
+  "AllowedValues" : ["t2.micro", "m3.medium", "m3.large", "m3.xlarge"],
+  "Description" : "Instance size."
+},
+"bUserAMI" : {
+  "Type" : "String",
+  "Default" : "ami-044a2f6d",
+  "AllowedPattern" : "ami-[a-z0-9]*",
+  "Description" : "Your instance image."
+},
+</code></pre>
+
+<pre><code>
+cUserKeys" : {
+  "Type" : "AWS::EC2::KeyPair::KeyName",
+  "Description" : "Your instance key pair name."
+},
+</code></pre>
