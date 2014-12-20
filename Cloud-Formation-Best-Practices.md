@@ -61,7 +61,28 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
-### Use Stack policies
+### Use Stack policies to protect critical resources
+
+The following policy prevents the replacement of our NAT server instances during a stack update.
+
+<pre><code>
+{
+  "Statement" : [
+  {
+    "Effect" : "Deny",
+    "Action" : "Update:Replace",
+    "Principal" : "*",
+    "Resource" : "LogicalResourceId/*NATServer*"
+    },
+  {
+    "Effect" : "Allow",
+    "Action" : "Update:*",
+    "Principal" : "*",
+    "Resource" : "*"
+   }
+  ]
+}
+</code></pre>
 
 ***
 
