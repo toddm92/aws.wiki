@@ -6,11 +6,9 @@ Validating your templates will help catch syntax and dependency issues before us
 
 ***
 
-### Use parameter constraints and AWS-specific parameter types
+### Use parameter constraints when possible
 
 Parameter constraints can help catch invalid values before launching a stack.
-
-Using parameter constraints.
 
 <pre><code>
 "OwnerService"                  : {
@@ -32,7 +30,11 @@ Using parameter constraints.
 },
 </code></pre>
 
-Using AWS-specific parameter types.
+***
+
+### Use AWS-specific parameter types
+
+The following lists the existing key pair names that are available in the region where you're launching the stack.
 
 <pre><code>
 UserKeys" : {
