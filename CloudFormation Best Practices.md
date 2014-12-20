@@ -61,7 +61,7 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
-### Use Stack policies to protect critical resources
+### Use stack policies to protect critical resources
 
 The following policy prevents the replacement of our NAT server instances during a stack update.
 
@@ -86,7 +86,7 @@ The following policy prevents the replacement of our NAT server instances during
 
 ***
 
-### Control Stack access with IAM
+### Control stack access with IAM
 
 <pre><code>
 {
