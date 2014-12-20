@@ -96,4 +96,4 @@ Check resources quotas via the Trusted Advisor >> Performance >> Service Limits
 
 ### Log CloudFormation API calls with CloudTrail
 
-Enable CloudTrail in all regions. CloudTrail is a service that captures API calls. Using the information collected in CloudTrail, you can determine what request was made to CloudFormation.
+Enable CloudTrail in all regions. CloudTrail is a service that captures API calls. Using the information collected in CloudTrail, you can determine what requests were made to CloudFormation.
