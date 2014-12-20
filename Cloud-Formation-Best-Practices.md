@@ -1,6 +1,6 @@
-### CloudFormation Tips
+### CloudFormation Goodies
 
-* **Validate your templates**
+### Validate your templates
 
 Validating your templates will help catch syntax and dependency issues before using them.
 
@@ -10,7 +10,7 @@ Validating your templates will help catch syntax and dependency issues before us
 ***
 
 
-* **Use parameter constraints and AWS-specific parameter types**
+### Use parameter constraints and AWS-specific parameter types
 
 Parameter constraints can help catch invalid values before creating a stack.
 
@@ -43,7 +43,7 @@ UserKeys" : {
 
 ***
 
-* **Use _NoEcho_ to protect sensitive data**
+### Use NoEcho to protect sensitive data
 
 Your sensitive information will not be displayed.
 
