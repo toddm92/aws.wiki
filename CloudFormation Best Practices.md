@@ -1,4 +1,4 @@
-### Validate your templates
+**Validate your templates**
 
 Validating your templates will help catch syntax and dependency issues before using them.
 
@@ -6,7 +6,7 @@ Validating your templates will help catch syntax and dependency issues before us
 
 ***
 
-### Use parameter constraints where possible
+**Use parameter constraints where possible**
 
 Parameter constraints can help catch invalid values before launching a stack.
 
@@ -32,7 +32,7 @@ Parameter constraints can help catch invalid values before launching a stack.
 
 ***
 
-### Use AWS-specific parameter types
+**Use AWS-specific parameter types**
 
 The following will list all the existing key pair names that are available in the region where you're launching the stack.
 
@@ -45,7 +45,7 @@ UserKeys" : {
 
 ***
 
-### Use NoEcho to hide sensitive data
+**Use NoEcho to hide sensitive data**
 
 Sensitive information such as usernames and passwords will not be displayed.
 
@@ -63,7 +63,7 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
-### Use stack policies to protect critical resources
+**Use stack policies to protect critical resources**
 
 The policy below prevents the replacement of our NAT server instances during a stack update.
 
@@ -88,7 +88,7 @@ The policy below prevents the replacement of our NAT server instances during a s
 
 ***
 
-### Control stack access with IAM
+**Control stack access with IAM**
 
 The following prevents an IAM user assigned this policy from updating or deleting stacks with "VPC" in the stack name.
 
@@ -117,7 +117,7 @@ The following prevents an IAM user assigned this policy from updating or deletin
 
 ***
 
-### Verify service limits
+**Verify service limits**
 
 Check resource quotas via Trusted Advisor >> Performance >> Service Limits
 
@@ -125,6 +125,6 @@ Check resource quotas via Trusted Advisor >> Performance >> Service Limits
 
 ***
 
-### Log CloudFormation API calls with CloudTrail
+**Log CloudFormation API calls with CloudTrail**
 
 Enable CloudTrail in all regions. CloudTrail is a service that captures API calls. Using the information collected in CloudTrail, you can determine what requests were made to CloudFormation.
