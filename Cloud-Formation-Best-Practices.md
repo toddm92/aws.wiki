@@ -2,11 +2,13 @@
 
 * **Validate your templates**
 
-Validating your templates will help catch syntax and dependency issues before you use them.
+Validating your templates will help catch syntax and dependency issues before using them.
 
 `aws cloudformation validate-template --template-body file://myCFN.template.json`
 
 * **Use parameter constraints and AWS-specific parameter types**
+
+Parameter constraints can help catch invalid values before creating a stack.
 
 Using parameter constraints.
 
