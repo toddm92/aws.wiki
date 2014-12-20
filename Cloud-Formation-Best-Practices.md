@@ -17,13 +17,13 @@ Parameter constraints can help catch invalid values before creating a stack.
 Using parameter constraints.
 
 <pre><code>
-"aInstanceType" : {
+"InstanceType" : {
   "Type" : "String",
   "Default" : "m3.medium",
   "AllowedValues" : ["t2.micro", "m3.medium", "m3.large", "m3.xlarge"],
   "Description" : "Instance size."
 },
-"bUserAMI" : {
+"UserAMI" : {
   "Type" : "String",
   "Default" : "ami-044a2f6d",
   "AllowedPattern" : "ami-[a-z0-9]*",
@@ -34,7 +34,7 @@ Using parameter constraints.
 Using AWS-specific parameter types.
 
 <pre><code>
-cUserKeys" : {
+UserKeys" : {
   "Type" : "AWS::EC2::KeyPair::KeyName",
   "Description" : "Your instance key pair name."
 },
@@ -43,3 +43,16 @@ cUserKeys" : {
 
 ***
 
+* **Use _NoEcho_ to protect sensitive data**
+
+Your sensitive information will not be displayed.
+
+<pre><code>
+"DBPassword": {
+  "NoEcho": "true",
+  "Description" : "Master password",
+  "Type": "String",
+  "MinLength": "8",
+  "MaxLength": "16"
+}
+</code></pre>
