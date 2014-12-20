@@ -117,7 +117,7 @@ The following prevents an IAM user assigned this policy from updating or deletin
 
 ### Verify service limits
 
-Check resources quotas via the Trusted Advisor >> Performance >> Service Limits
+Check resource quotas via Trusted Advisor >> Performance >> Service Limits
 
 [AWS Service Limits](http://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html)
 
