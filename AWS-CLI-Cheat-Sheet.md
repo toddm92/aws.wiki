@@ -41,9 +41,9 @@ aws cloudformation list-stacks \
 **Viewing stack events and resources**
 
 <pre>
-aws cloudformation describe-stack-events --stack-name &lt;stack_name&gt;
+aws cloudformation describe-stack-events --stack-name &lt;stack-name&gt;
 
-aws cloudformation list-stack-resources --stack-name &lt;stack_name&gt;
+aws cloudformation list-stack-resources --stack-name &lt;stack-name&gt;
 </pre>
 
 
