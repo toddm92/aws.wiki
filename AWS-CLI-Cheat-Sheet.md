@@ -12,8 +12,9 @@ aws s3api get-bucket-location --bucket &lt;bucket-name&gt;
 
 **Describe autoscale group details and member instances**
 
-`aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names <as-group-name>`
-
+<pre>
+aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names &lt;as-group-name&gt;
+</pre>
 
 ***
 
