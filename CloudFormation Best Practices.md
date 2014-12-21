@@ -80,6 +80,8 @@ The Outputs section, along with the Fn::GetAtt intrinsic function, returns the v
 }
 </code></pre>
 
+[Fn::GetAtt Attributes](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html)
+
 ***
 
 **Use stack policies to protect critical resources**
