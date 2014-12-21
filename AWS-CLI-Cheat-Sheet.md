@@ -117,21 +117,17 @@
 
 **Registering and removing instances**
 
-<pre><code>
-aws elb register-instances-with-load-balancer \
+`aws elb register-instances-with-load-balancer \
  --load-balancer-name &lt;lb-name&gt; \
  --instances &lt;instance-id&gt;
 
-aws elb deregister-instances-from-load-balancer \
+`aws elb deregister-instances-from-load-balancer \
  --load-balancer-name &lt;lb-name&gt; \
- --instances &lt;instance-id&gt;
-</code></pre>
+ --instances &lt;instance-id&gt;`
 
 **Viewing the health of your ELB instances**
 
-<pre><code>
-aws elb describe-instance-health --load-balancer-name <lb-name>
-</code></pre>
+`aws elb describe-instance-health --load-balancer-name <lb-name>`
 
 ***
 
@@ -139,29 +135,24 @@ aws elb describe-instance-health --load-balancer-name <lb-name>
 
 **Uploading a server certificate**
 
-<pre><code>
-aws iam upload-server-certificate \
+`aws iam upload-server-certificate \
  --server-certificate-name my.cert.com \
  --certificate-body file://my.cert.com.crt \
  --private-key file://my.cert.com.key \
- --certificate-chain file://Verisign_Chain_CA.crt
-</code></pre>
+ --certificate-chain file://Verisign_Chain_CA.crt`
 
 **Listing your certificates**
 
-<pre><code>
-aws iam list-server-certificates
-</code></pre>
+`aws iam list-server-certificates`
 
-<hr>
+***
 
-<b>Using the "--query" option</b>
-<br>
+**Using the "--query" option**
+
 (JMESPath query language for JSON)
-<p>
 
 <b>Describe all instances in a region, or in a specific VPC</b>
-<br>
+
 <pre><code>
 aws ec2 describe-instances \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
