@@ -150,25 +150,32 @@ aws ec2 describe-vpc-peering-connections
 
 **Describing**
 
-`aws elb describe-load-balancers --load-balancer-names <lb-name>`
+<pre>
+aws elb describe-load-balancers --load-balancer-names &lt;lb-name&gt;
 
-`aws elb describe-load-balancer-attributes --load-balancer-name <lb-name>`
+aws elb describe-load-balancer-attributes --load-balancer-name &lt;lb-name&gt;
 
-`aws elb describe-load-balancer-policies --policy-names [ <policy-name> | ELBSecurityPolicy-2014-10 ]`
+aws elb describe-load-balancer-policies \
+ --policy-names [ &lt;policy-name&gt; | ELBSecurityPolicy-2014-10 ]
+</pre>
 
 **Registering and removing instances**
 
-`aws elb register-instances-with-load-balancer
- --load-balancer-name <lb-name>
- --instances <instance-id>`
+<pre>
+aws elb register-instances-with-load-balancer
+ --load-balancer-name &lt;lb-name&gt;
+ --instances &lt;instance-id&gt;
 
-`aws elb deregister-instances-from-load-balancer
- --load-balancer-name <lb-name>
- --instances <instance-id>`
+aws elb deregister-instances-from-load-balancer
+ --load-balancer-name &lt;lb-name&gt;
+ --instances &lt;instance-id&gt;
+</pre>
 
 **Viewing the health of your ELB instances**
 
-`aws elb describe-instance-health --load-balancer-name <lb-name>`
+<pre>
+aws elb describe-instance-health --load-balancer-name &lt;lb-name&gt;
+</pre>
 
 ***
 
