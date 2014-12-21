@@ -141,7 +141,9 @@
 
 ***
 
-### Using the "--query" option (JMESPath query language for JSON)
+### Using the "--query" option
+
+(JMESPath query language for JSON)
 
 `aws ec2 describe-instances --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
 
