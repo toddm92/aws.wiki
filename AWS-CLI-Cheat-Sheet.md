@@ -55,10 +55,10 @@ aws cloudformation list-stack-resources --stack-name &lt;stack-name&gt;
 
 <pre>
 aws cloudtrail create-subscription \
- --name=cloudtrail-logs-ue1 \
- --s3-use-bucket=cloudtrail-logs \
- --s3-prefix=stage \
- --sns-new-topic=cloudtrail-stage-notify-ue1
+ --name cloudtrail-logs-ue1 \
+ --s3-use-bucket cloudtrail-logs \
+ --s3-prefix stage \
+ --sns-new-topic cloudtrail-stage-notify-ue1
 </pre>
 
 **Describing and retrieving status**
