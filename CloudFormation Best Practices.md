@@ -63,9 +63,9 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
-**Include an Output section**
+**Include an Outputs section**
 
-The information you need at your fingertips.
+The Outputs section, along with the Fn::GetAtt intrinsic function, returns the value of an attribute.  Handy for keeping the data you want at your fingertips.
 
 <pre><code>
 "Outputs" : {
