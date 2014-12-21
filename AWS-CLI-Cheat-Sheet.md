@@ -23,9 +23,13 @@ aws autoscaling describe-auto-scaling-groups \
 
 **Template validation**
 
-`aws cloudformation validate-template --template-body file://myCFN.template.json`
+<pre>
+aws cloudformation validate-template \
+ --template-body file://myCFN.template.json`
 
-`aws cloudformation validate-template --template-url https://s3.amazonaws.com/cfn/myCFN.template.json`
+aws cloudformation validate-template \
+ --template-url https://s3.amazonaws.com/cfn/myCFN.template.json
+</pre>
 
 **Listing stacks**
 
