@@ -147,13 +147,13 @@
 
 <b>Describe all instances in a region, or in a specific VPC</b>
 <pre><code>
-`aws ec2 describe-instances \
+aws ec2 describe-instances \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
- --output table`
+ --output table
 
-`aws ec2 describe-instances --filters Name=vpc-id,Values=vpc-id \
+aws ec2 describe-instances --filters Name=vpc-id,Values=vpc-id \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
- --output table`
+ --output table
 </code></pre>
 
 Output:
