@@ -94,37 +94,54 @@ aws ec2 terminate-instances --instance-ids &lt;instance-id&gt;
 
 **Viewing console output**
 
-`aws ec2 get-console-output --instance-id <instance-id>`
+<pre>
+aws ec2 get-console-output --instance-id &lt;instance-id&gt;
+</pre>
 
 **Listing images**
 
-`aws ec2 describe-images --image-ids <ami-id>`
+<pre>
+aws ec2 describe-images --image-ids &lt;ami-id&gt;
+</pre>
 
 **Creating an AMI**
 
-`aws ec2 create-image --instance-id <instance-id> --name myAMI --description 'Test AMI'`
+<pre>
+aws ec2 create-image \
+ --instance-id &lt;instance-id&gt; \
+ --name myAMI \
+ --description 'Test AMI'
+</pre>
 
 **Viewing a security group**
 
-`aws ec2 describe-security-groups --group-names <group-name>`
+<pre>
+aws ec2 describe-security-groups --group-names &lt;group-name&gt;
+</pre>
 
 **Checking the enhanced networking attribute**
 
-`aws ec2 describe-instance-attribute --instance-id <instance-id> --attribute sriovNetSupport`
+<pre>
+aws ec2 describe-instance-attribute \
+ --instance-id &lt;instance-id&gt; \
+ --attribute sriovNetSupport
+</pre>
 
 ***
 
 ### VPC
 
-`aws ec2 describe-vpcs`
+<pre>
+aws ec2 describe-vpcs
 
-`aws ec2 describe-subnets --filters Name=vpc-id,Values=<vpc-id>`
+aws ec2 describe-subnets --filters Name=vpc-id,Values=&lt;vpc-id&gt;
 
-`aws ec2 describe-route-tables --filters Name=vpc-id,Values=<vpc-id>`
+aws ec2 describe-route-tables --filters Name=vpc-id,Values=&lt;vpc-id&gt;
 
-`aws ec2 describe-network-acls --filters Name=vpc-id,Values=<vpc-id>`
+aws ec2 describe-network-acls --filters Name=vpc-id,Values=&lt;vpc-id&gt;
 
-`aws ec2 describe-vpc-peering-connections`
+aws ec2 describe-vpc-peering-connections
+</pre>
 
 
 ***
