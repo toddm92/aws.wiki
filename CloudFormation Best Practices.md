@@ -2,7 +2,10 @@
 
 Validating your templates will help catch syntax and dependency issues before using them.
 
-`aws cloudformation validate-template --template-body file://myCFN.template.json`
+<pre>
+aws cloudformation validate-template \
+ --template-body file://myCFN.template.json
+</pre>
 
 ***
 
