@@ -151,7 +151,7 @@ aws ec2 describe-instances \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
  --output table
 
-aws ec2 describe-instances --filters Name=vpc-id,Values=vpc-id \
+aws ec2 describe-instances --filters Name=vpc-id,Values=&lt;vpc-id&gt; \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
  --output table
 </code></pre>
