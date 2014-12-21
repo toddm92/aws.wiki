@@ -2,8 +2,9 @@
 
 **Bucket location**
 
+<pre><code>
 `aws s3api get-bucket-location --bucket <bucket-name>`
-
+</code></pre>
 
 ***
 
