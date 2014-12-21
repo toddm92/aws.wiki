@@ -63,9 +63,11 @@ aws cloudtrail create-subscription \
 
 **Describing and retrieving status**
 
-`aws cloudtrail describe-trails`
+<pre>
+aws cloudtrail describe-trails
 
-`aws cloudtrail get-trail-status --name cloudtrail-logs-ue1`
+aws cloudtrail get-trail-status --name cloudtrail-logs-ue1
+</pre>
 
 
 ***
