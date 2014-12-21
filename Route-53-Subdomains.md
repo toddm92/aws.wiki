@@ -39,13 +39,21 @@ _**Note:** The parent domain and subdomain can be located in the same account, o
 
 Create a new subdomain zone...
 
-`aws route53 create-hosted-zone --name sub.mydomain.com. --caller-reference mysubdomain`
+<pre>
+aws route53 create-hosted-zone \
+ --name sub.mydomain.com. \
+ --caller-reference mysubdomain
+</pre>
 
 Take note of the name servers from the JSON output delegated to the new zone.  You'll need them in the next step to create a NS record in the parent domain.
 
 Create a new NS record in the parent domain...
 
-`aws route53 change-resource-record-sets --hosted-zone-id <parent-zone-id> --change-batch file://r53-ns-batch.json`
+<pre>
+aws route53 change-resource-record-sets \
+ --hosted-zone-id &lt;parent-zone-id&gt; \
+ --change-batch file://r53-ns-batch.json
+</pre>
 
 r53 NS batch file template:
 <pre>
@@ -84,14 +92,20 @@ Creating a new hosted zone and changing resource record sets take time to propag
 
 Checking the status of your changes...
 
-`aws route53 get-change --id <change-id>`
+<pre>
+aws route53 get-change --id &lt;change-id&gt;
+</pre>
 
 
 ***
 
 ### Populating a Zone With Basic Record Sets
 
-`aws route53 change-resource-record-sets --hosted-zone-id <zone-id> --change-batch file://r53-a-batch.json`
+<pre>
+aws route53 change-resource-record-sets \
+ --hosted-zone-id &lt;zone-id&gt; \
+ --change-batch file://r53-a-batch.json
+</pre>
 
 r53 A batch file template:
 <pre>
