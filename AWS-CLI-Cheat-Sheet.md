@@ -33,13 +33,18 @@ aws cloudformation validate-template \
 
 **Listing stacks**
 
-`aws cloudformation list-stacks --stack-status-filter [ CREATE_COMPLETE | UPDATE_COMPLETE | etc.. ]`
+<pre>
+aws cloudformation list-stacks \
+ --stack-status-filter [ CREATE_COMPLETE | UPDATE_COMPLETE | etc.. ]
+</pre>
 
 **Viewing stack events and resources**
 
-`aws cloudformation describe-stack-events --stack-name <stack_name>`
+<pre>
+aws cloudformation describe-stack-events --stack-name &lt;stack_name&gt;
 
-`aws cloudformation list-stack-resources --stack-name <stack_name>`
+aws cloudformation list-stack-resources --stack-name &lt;stack_name&gt;
+</pre>
 
 
 ***
