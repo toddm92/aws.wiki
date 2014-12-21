@@ -145,9 +145,9 @@
 
 (JMESPath query language for JSON)
 
-`aws ec2 describe-instances --profile <name> --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
+`aws ec2 describe-instances --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
 
-`aws ec2 describe-instances --filters Name=vpc-id,Values=<vpc-id> --profile <name> --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
+`aws ec2 describe-instances --filters Name=vpc-id,Values=<vpc-id> --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
 
 Output:
 <pre>
