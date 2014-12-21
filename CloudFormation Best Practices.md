@@ -9,7 +9,7 @@ aws cloudformation validate-template \
 
 ***
 
-**Use parameter constraints where possible**
+**Use parameter constraints**
 
 Parameter constraints can help catch invalid values before launching a stack.
 
