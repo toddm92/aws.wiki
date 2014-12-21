@@ -68,7 +68,7 @@ _**Note:** NoEcho is set to false by default._
 
 **Include an Outputs section**
 
-The Outputs section, along with the Fn::GetAtt intrinsic function, returns the value of an attribute.  Handy for keeping the data you want in one place.
+The Outputs section, along with the Fn::GetAtt intrinsic function, returns the value of an attribute.  Handy for keeping the information you want in one place.
 
 <pre><code>
 "Outputs" : {
