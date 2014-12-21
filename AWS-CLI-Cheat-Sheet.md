@@ -3,7 +3,7 @@
 **Bucket location**
 
 <pre>
-`aws s3api get-bucket-location --bucket <bucket-name>`
+aws s3api get-bucket-location --bucket <bucket-name>
 </pre>
 
 ***
@@ -154,7 +154,7 @@
 
 <b>Describe all instances in a region, or in a specific VPC</b>
 
-<pre><code>
+<pre>
 aws ec2 describe-instances \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
  --output table
@@ -163,7 +163,7 @@ aws ec2 describe-instances \
  --filters Name=vpc-id,Values=&lt;vpc-id&gt; \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
  --output table
-</code></pre>
+</pre>
 
 Output:
 <pre>
