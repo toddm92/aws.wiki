@@ -154,7 +154,7 @@ aws cloudformation validate-template \
 
 ***
 
-**Using the "--query" option**
+### Using the "--query" option
 
 (JMESPath query language for JSON)
 
