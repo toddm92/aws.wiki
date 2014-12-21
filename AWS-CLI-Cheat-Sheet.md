@@ -145,7 +145,7 @@
 
 (JMESPath query language for JSON)
 
-**Describe all instances in a region**
+<b>Describe all instances in a region</b>
 <pre><code>
 aws ec2 describe-instances --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table
 </code></pre>
