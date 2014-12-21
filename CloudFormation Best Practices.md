@@ -63,6 +63,15 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
+**Use DependsOn to control resource creation**
+
+You can specify that the creation of a specific resource follows another with the "DependsOn" attribute.  It also helps make clear the design flow of your template.
+
+
+
+
+***
+
 **Use stack policies to protect critical resources**
 
 The policy below prevents the replacement of our NAT server instances during a stack update.
