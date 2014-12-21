@@ -63,12 +63,22 @@ _**Note:** NoEcho is set to false by default._
 
 ***
 
-**Use DependsOn to control resource creation**
+**Include an Output section**
 
-You can specify that the creation of a specific resource follows another with the "DependsOn" attribute.  It also helps make clear the design flow of your template.
+The information you need at your fingertips.
 
-
-
+<pre><code>
+"Outputs" : {
+  "NatId" : {
+  "Description"                 : "NAT Id",
+  "Value"                       : { "Ref" : "ec2NATInstance" }
+  },
+  "NatIP" : {
+  "Description"                 : "NAT Public IP",
+  "Value"                       : { "Fn::GetAtt" : [ "ec2NATInstance", "PublicIp" ] }
+  }
+}
+</code></pre>
 
 ***
 
