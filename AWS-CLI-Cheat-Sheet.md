@@ -117,13 +117,13 @@
 
 **Registering and removing instances**
 
-`aws elb register-instances-with-load-balancer \
- --load-balancer-name &lt;lb-name&gt; \
- --instances &lt;instance-id&gt;
+`aws elb register-instances-with-load-balancer
+ --load-balancer-name <lb-name>
+ --instances <instance-id>`
 
-`aws elb deregister-instances-from-load-balancer \
- --load-balancer-name &lt;lb-name&gt; \
- --instances &lt;instance-id&gt;`
+`aws elb deregister-instances-from-load-balancer
+ --load-balancer-name <lb-name>
+ --instances <instance-id>`
 
 **Viewing the health of your ELB instances**
 
@@ -135,10 +135,10 @@
 
 **Uploading a server certificate**
 
-`aws iam upload-server-certificate \
- --server-certificate-name my.cert.com \
- --certificate-body file://my.cert.com.crt \
- --private-key file://my.cert.com.key \
+`aws iam upload-server-certificate
+ --server-certificate-name my.cert.com
+ --certificate-body file://my.cert.com.crt
+ --private-key file://my.cert.com.key
  --certificate-chain file://Verisign_Chain_CA.crt`
 
 **Listing your certificates**
