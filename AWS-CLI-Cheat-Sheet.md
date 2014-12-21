@@ -183,15 +183,19 @@ aws elb describe-instance-health --load-balancer-name &lt;lb-name&gt;
 
 **Uploading a server certificate**
 
-`aws iam upload-server-certificate
+<pre>
+aws iam upload-server-certificate
  --server-certificate-name my.cert.com
  --certificate-body file://my.cert.com.crt
  --private-key file://my.cert.com.key
- --certificate-chain file://Verisign_Chain_CA.crt`
+ --certificate-chain file://Verisign_Chain_CA.crt
+</pre>
 
 **Listing your certificates**
 
-`aws iam list-server-certificates`
+<pre>
+aws iam list-server-certificates
+</pre>
 
 ***
 
