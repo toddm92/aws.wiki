@@ -155,11 +155,12 @@ aws iam list-server-certificates
 
 ***
 
-### Using the "--query" option
-
+<b>Using the "--query" option</b>
+<br>
 (JMESPath query language for JSON)
-
+<p>
 <b>Describe all instances in a region, or in a specific VPC</b>
+<br>
 <pre><code>
 aws ec2 describe-instances \
  --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' \
