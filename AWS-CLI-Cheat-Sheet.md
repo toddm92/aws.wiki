@@ -76,17 +76,21 @@ aws cloudtrail get-trail-status --name cloudtrail-logs-ue1
 
 **Describing**
 
-`aws ec2 describe-instances --instance-ids <instance-id>`
+<pre>
+aws ec2 describe-instances --instance-ids &lt;instance-id&gt;
+</pre>
 
 **Starting, stopping, rebooting and killing an instance**
 
-`aws ec2 start-instances --instance-ids <instance-id>`
+<pre>
+aws ec2 start-instances --instance-ids &lt;instance-id&gt;
 
-`aws ec2 stop-instances --instance-ids <instance-id>`
+aws ec2 stop-instances --instance-ids &lt;instance-id&gt;
 
-`aws ec2 reboot-instances --instance-ids <instance-id>`
+aws ec2 reboot-instances --instance-ids &lt;instance-id&gt;
 
-`aws ec2 terminate-instances --instance-ids <instance-id>`
+aws ec2 terminate-instances --instance-ids &lt;instance-id&gt;
+</pre>
 
 **Viewing console output**
 
