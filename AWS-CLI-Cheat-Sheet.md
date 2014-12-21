@@ -153,12 +153,13 @@ aws iam upload-server-certificate \
 aws iam list-server-certificates
 </code></pre>
 
-***
+<hr>
 
 <b>Using the "--query" option</b>
 <br>
 (JMESPath query language for JSON)
 <p>
+
 <b>Describe all instances in a region, or in a specific VPC</b>
 <br>
 <pre><code>
