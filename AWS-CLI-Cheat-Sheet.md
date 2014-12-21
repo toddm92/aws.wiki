@@ -137,3 +137,23 @@
 **Listing your certificates**
 
 `aws iam list-server-certificates`
+
+
+***
+
+### Using the "--query" option
+
+`aws ec2 describe-instances --query 'Reservations[*].Instances[*].{Id:InstanceId,Pub:PublicIpAddress,Pri:PrivateIpAddress,State:State.Name}' --output table`
+
+Output:
+<pre>
+--------------------------------------------------------------
+|                      DescribeInstances                     |
++------------+-----------------+------------------+----------+
+|     Id     |       Pri       |       Pub        |  State   |
++------------+-----------------+------------------+----------+
+|  i-e44ac30e|  10.79.129.62   |  54.172.232.200  |  running |
+|  i-68dd7282|  10.79.133.95   |  54.172.204.142  |  running |
+|  i-60e5f38d|  10.79.130.54   |  54.172.145.250  |  running |
+...
+</pre>
