@@ -89,7 +89,7 @@ Organize and easily find the information you want. The Outputs section, when use
 
 **Use CloudFormation::Init to install packages and customize the OS**
 
-The example below configures iptables and disables the sendmail service.  cfn-init is called from the UserData section. Also see, cfn-hup.
+This example configures iptables and ensures that it's running.  It disables the sendmail service.  cfn-init is called from the UserData section. Also see, cfn-hup.
 
 <pre><code>
 "asBastionlaunch" : {
