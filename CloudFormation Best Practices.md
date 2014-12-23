@@ -89,7 +89,66 @@ Organize and easily find the information you want. The Outputs section, when use
 
 **Use cfn-init to install packages and customize the OS**
 
+<pre><code>
+"asBastionlaunch" : {
+  "Type" : "AWS::AutoScaling::LaunchConfiguration",
+    "Metadata" : {
+    "Comment" : "Setup iptables and disable unwanted services",
+      "AWS::CloudFormation::Init" : {
+        "config" : {
+          "commands" : {
+            "iptables.sh" : {
+              "command" : {
+                "Fn::Join" : [ "",
+                [ "/sbin/iptables -F\n", 
+                  "/sbin/iptables -P INPUT DROP\n",
+                  "/sbin/iptables -P FORWARD DROP\n",
+                  "/sbin/iptables -P OUTPUT ACCEPT\n",
+                  "/sbin/iptables -A INPUT -p tcp --dport 22 -j ACCEPT\n",
+                  "/sbin/iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT\n",
+                  "/sbin/iptables -A INPUT -i lo -j ACCEPT\n",
+                  "/sbin/service iptables save\n" ]             
+                ]
+          } } },
+          "services" : {
+            "sysvinit" : {
+              "sendmail" : {
+                "enabled" : "false",
+                "ensureRunning" : "false"
+              },
+              "iptables" : {
+                "enabled" : "true",
+                "ensureRunning" : "true"
+          } } }
+        }
+      }
+    },
+  "Properties" : {
+    "ImageId"                       : { "Fn::FindInMap" : [ "RegionLinuxAMI", { "Ref" : "AWS::Region" }, "AMI" ] },
+    "KeyName"                       : { "Ref" : "cUserKeys" },
+    "InstanceType"                  : { "Ref" : "bInstanceType" },
+    "InstanceMonitoring"            : "false",
+    "IamInstanceProfile"            : { "Ref" : "iamBastionProfile" },
+    "AssociatePublicIpAddress"      : "true",
+    "SecurityGroups"                : [ { "Ref" : "ec2BastionSecurityGroup" } ],
+    "UserData" : {
+      "Fn::Base64" : {
+        "Fn::Join" : [ "",
+        [ "#!/bin/bash -ex\n",
+          "yum update -y aws-cfn-bootstrap\n",
+          "yum update -y\n",
 
+          "# Work on Metadata.\n",
+          "/opt/aws/bin/cfn-init -v",
+          " --stack ", { "Ref" : "AWS::StackName" },
+          " --resource asBastionlaunch\n" ]
+        ]
+      }
+    }
+  },
+  "DependsOn" : [ "iamBastionProfile", "ec2BastionSecurityGroup" ]
+},
+</code></pre>
 
 ***
 
