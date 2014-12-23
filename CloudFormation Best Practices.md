@@ -87,6 +87,12 @@ Organize and easily find the information you want. The Outputs section, when use
 
 ***
 
+**Use cfn-init to install packages and customize the OS**
+
+
+
+***
+
 **Use stack policies to protect critical resources**
 
 The policy below prevents the replacement of our NAT server instances during a stack update.
