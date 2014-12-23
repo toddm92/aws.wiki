@@ -124,13 +124,7 @@ Organize and easily find the information you want. The Outputs section, when use
       }
     },
   "Properties" : {
-    "ImageId"                       : { "Fn::FindInMap" : [ "RegionLinuxAMI", { "Ref" : "AWS::Region" }, "AMI" ] },
-    "KeyName"                       : { "Ref" : "cUserKeys" },
-    "InstanceType"                  : { "Ref" : "bInstanceType" },
-    "InstanceMonitoring"            : "false",
-    "IamInstanceProfile"            : { "Ref" : "iamBastionProfile" },
-    "AssociatePublicIpAddress"      : "true",
-    "SecurityGroups"                : [ { "Ref" : "ec2BastionSecurityGroup" } ],
+   ...
     "UserData" : {
       "Fn::Base64" : {
         "Fn::Join" : [ "",
@@ -145,9 +139,7 @@ Organize and easily find the information you want. The Outputs section, when use
         ]
       }
     }
-  },
-  "DependsOn" : [ "iamBastionProfile", "ec2BastionSecurityGroup" ]
-},
+  }
 </code></pre>
 
 ***
