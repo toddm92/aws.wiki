@@ -46,7 +46,7 @@ UserKeys" : {
 }
 </code></pre>
 
-Allows you to choose one or more existing subnets ids.
+Allows you to choose one or more existing Subnet Ids.
 
 <pre><code>
 "PubSubnets" : {
