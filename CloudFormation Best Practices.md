@@ -51,7 +51,7 @@ Allows you to choose one or more existing subnets ids.
 <pre><code>
   "PubSubnets" : {
     "Description" : "Public Subnet IDs",
-    "Type" : "List<AWS::EC2::Subnet::Id>"
+    "Type" : "List&lt;AWS::EC2::Subnet::Id&gt;"
   }
 }
 </code></pre>
