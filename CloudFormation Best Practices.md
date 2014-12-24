@@ -68,7 +68,7 @@ _**Note:** NoEcho is set to false by default._
 
 **Include an Outputs section**
 
-Organize and easily find the information you want. The Outputs section, when used with the Fn::GetAtt intrinsic function, returns the value of one or more attributes.  This snippet returns the public IP address for our NAT server.
+Organize and easily find the information you want. The Outputs section, when used with the Fn::GetAtt intrinsic function, returns the value of one or more attributes.  This code snippet returns the public IP address for our NAT server.
 
 <pre><code>
 "Outputs" : {
