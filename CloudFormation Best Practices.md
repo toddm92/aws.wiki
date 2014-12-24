@@ -1,4 +1,4 @@
-**Validate your templates**
+**Validate your template**
 
 Validating your templates will help catch syntax and dependency issues before using them.
 
