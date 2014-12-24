@@ -30,29 +30,28 @@ Parameter constraints can help catch invalid values before launching a stack.
   "MinValue"                    : "0",
   "MaxValue"                    : "1",
   "Description"                 : "Enter '1' to launch a bastion host, or '0' to terminate."
-},
+}
 </code></pre>
 
 ***
 
 **Use AWS-specific parameter types**
 
-List all the existing key pair names that are available to choose from in the region where you're launching the stack.
+This example will list all the existing key pair names that are available to choose from in the region where you're launching the stack.
 
 <pre><code>
 UserKeys" : {
   "Type"                        : "AWS::EC2::KeyPair::KeyName",
   "Description"                 : "Your instance key pair name."
-},
+}
 </code></pre>
 
 Allows you to choose one or more existing subnets ids.
 
 <pre><code>
-  "PubSubnets" : {
-    "Description" : "Public Subnet IDs",
-    "Type" : "List&lt;AWS::EC2::Subnet::Id&gt;"
-  }
+"PubSubnets" : {
+  "Type"                        : "List&lt;AWS::EC2::Subnet::Id&gt;,"
+  "Description"                 : "Public Subnet IDs."
 }
 </code></pre>
 
