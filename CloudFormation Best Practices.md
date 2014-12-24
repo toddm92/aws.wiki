@@ -37,13 +37,23 @@ Parameter constraints can help catch invalid values before launching a stack.
 
 **Use AWS-specific parameter types**
 
-The following example will list all the existing key pair names that are available to choose from in the region where you're launching the stack.
+List all the existing key pair names that are available to choose from in the region where you're launching the stack.
 
 <pre><code>
 UserKeys" : {
   "Type"                        : "AWS::EC2::KeyPair::KeyName",
   "Description"                 : "Your instance key pair name."
 },
+</code></pre>
+
+Allows you to choose one or more existing subnets ids.
+
+<pre><code>
+  "PubSubnets" : {
+    "Description" : "Public Subnet IDs",
+    "Type" : "List<AWS::EC2::Subnet::Id>"
+  }
+}
 </code></pre>
 
 ***
