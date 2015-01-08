@@ -1,3 +1,8 @@
+<ol>
+<li> Validate your templates
+<li> Use parameter constraints
+</ol>
+
 **Validate your templates**
 
 Validating your templates will help catch syntax and dependency issues before using them.
