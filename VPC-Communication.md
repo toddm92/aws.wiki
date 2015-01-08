@@ -4,5 +4,5 @@
 <pre>
 ACL          Network Access Control List
 SG           Security Group
-N            Instance with an EIP (Elastic IP address)
+N            Instance with assigned EIP (Elastic IP address)
 </pre>
