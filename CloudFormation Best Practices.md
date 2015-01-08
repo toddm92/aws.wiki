@@ -1,4 +1,4 @@
-### Top Ten
+### (My) Top Ten
 
 <ol>
 <li> Validate your templates
@@ -12,6 +12,10 @@
 <li> Verify service limits
 <li> Log CloudFormation API calls with CloudTrail
 </ol>
+
+
+***
+
 
 **Validate your templates**
 
