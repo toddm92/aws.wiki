@@ -1,6 +1,16 @@
+### Top Ten
+
 <ol>
 <li> Validate your templates
 <li> Use parameter constraints
+<li> Use AWS-specific parameter types
+<li> Use NoEcho to hide sensitive data
+<li> Include an Outputs section
+<li> Use CloudFormation::Init to install packages and customize the OS
+<li> Use stack policies to protect critical resources
+<li> Control stack access with IAM
+<li> Verify service limits
+<li> Log CloudFormation API calls with CloudTrail
 </ol>
 
 **Validate your templates**
