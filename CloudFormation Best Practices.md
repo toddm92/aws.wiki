@@ -1,4 +1,4 @@
-### (My) Top Ten
+### (my) Top Ten
 
 <ol>
 <li> Validate your templates
