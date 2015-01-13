@@ -21,9 +21,10 @@ Host 10.10.*
 #
 </pre>
 
-Logging into an instance located in a private subnet using the proxy.
-
+<b>Logging into an instance located in a private subnet using the proxy.</b>
+<pre>
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
+</pre>
 
 <pre>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
