@@ -14,6 +14,8 @@ ProxyCommand ssh -i &lt;proxy_pem_key&gt; -W %h:%p ec2-user@&lt;proxy_public_EIP
 </pre>
 
 <b>~/.ssh/config</b>
+
+Example:
 <pre>
 # Proxy for my private subnets: vpc-9871c123 10.10.0.0/16
 Host 10.10.*
@@ -26,6 +28,7 @@ Host 10.10.*
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
 </pre>
 
+Example:
 <pre>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
 Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
@@ -51,6 +54,8 @@ ssh-add -l
 </pre>
 
 <b>Logging back into your private instance</b>
+
+Example:
 <pre>
 ssh -l ec2-user 10.10.245.42
 Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
