@@ -37,7 +37,7 @@ Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
 [ec2-user@ip-10-10-245-42 ~]$ 
 </pre>
 
-<b>Adding the pem key to your keychain (Mac OS)</b>
+<b>Adding a pem key to your keychain (Mac OS)</b>
 <pre>
 ssh-add ~/aws/keys/my-keys.pem
 Identity added: /Users/Dude/aws/keys/my-keys.pem (/Users/Dude/aws/keys/my-keys.pem)
@@ -60,4 +60,10 @@ Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
       ___|\___|___|
 ...
 [ec2-user@ip-10-10-245-42 ~]$ 
+</pre>
+
+<b>Removing a pem key from your keychain</b>
+<pre>
+ssh-add -d ~/aws/keys/my-keys.pub
+Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
 </pre>
