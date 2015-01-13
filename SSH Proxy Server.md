@@ -1,0 +1,61 @@
+### Setting up a SSH Proxy Server
+
+<b>Steps to setup a SSH proxy/bastion server</b>
+<ol>
+<li> Launch an AWS linux instance in a publicly accessible subnet within your VPC
+<li> Associate an EIP (or public IP) with the new instance
+<li> Assign the instance to a strict IAM Role policy
+<li> The instance security group should only permit SSH from your location
+<li> Perform a yum update and harden the OS { turn off unneeded services, enable selinux, etc. }
+</ol>
+
+### Setting up your local SSH config
+
+ssh -i <the_pem_key_assigned_to_your_proxy_instance> -W %h:%p ec2-user@<your_proxy_public_EIP_address>
+
+<b>~/.ssh/config</b>
+<pre>
+# Proxy for my private subnets: vpc-9871c123 10.10.0.0/16
+Host 10.10.*
+    ProxyCommand ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@54.174.198.212
+#
+</pre>
+
+Logging into an instance located in a private subnet using the proxy.
+
+ssh -l ec2-user -i <private_instance_pem_key> <private_instance_ip_address>
+
+<pre>
+ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
+Last login: Tue Jan 13 20:54:51 2015 from ip-10-76-244-4.ec2.internal
+
+       __|  __|_  )
+       _|  (     /   Amazon Linux AMI
+      ___|\___|___|
+...
+</pre>
+
+Adding your pem key to the keychain (Mac OS) 
+
+<pre>
+ssh-add ~/aws/keys/my-keys.pem
+Identity added: /Users/Dude/aws/keys/my-keys.pem (/Users/Dude/aws/keys/my-keys.pem)
+</pre>
+
+Listing the keys in your keychain
+
+<pre>
+ssh-add -l
+2048 65:6d:9d:38:7d:7d:d8:bd:33:25:59:86:b7:c6:53:17 /Users/Dude/.ssh/id_rsa (RSA)
+2048 40:e8:90:bd:c5:46:d4:08:b4:91:6f:5e:13:e0:c7:5a /Users/Dude/aws/keys/my-keys.pem (RSA)
+</pre>
+
+<pre>
+ssh -l ec2-user 10.76.245.42
+Last login: Tue Jan 13 20:25:26 2015 from ip-10-76-244-22.ec2.internal
+
+       __|  __|_  )
+       _|  (     /   Amazon Linux AMI
+      ___|\___|___|
+...
+</pre>
