@@ -28,7 +28,7 @@ ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_addr
 
 <pre>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
-Last login: Tue Jan 13 20:54:51 2015 from ip-10-10-244-4.ec2.internal
+Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
 
        __|  __|_  )
        _|  (     /   Amazon Linux AMI
@@ -37,23 +37,22 @@ Last login: Tue Jan 13 20:54:51 2015 from ip-10-10-244-4.ec2.internal
 </pre>
 
 <b>Adding your pem key to the keychain (Mac OS)</b>
-
 <pre>
 ssh-add ~/aws/keys/my-keys.pem
 Identity added: /Users/Dude/aws/keys/my-keys.pem (/Users/Dude/aws/keys/my-keys.pem)
 </pre>
 
-Listing the keys in your keychain
-
+<b>Listing the keys in your keychain</b>
 <pre>
 ssh-add -l
 2048 65:6d:9d:38:7d:7d:d8:bd:33:25:59:86:b7:c6:53:17 /Users/Dude/.ssh/id_rsa (RSA)
 2048 40:e8:90:bd:c5:46:d4:08:b4:91:6f:5e:13:e0:c7:5a /Users/Dude/aws/keys/my-keys.pem (RSA)
 </pre>
 
+<b>Logging back into your private instance</b>
 <pre>
-ssh -l ec2-user 10.76.245.42
-Last login: Tue Jan 13 20:25:26 2015 from ip-10-10-244-4.ec2.internal
+ssh -l ec2-user 10.10.245.42
+Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
 
        __|  __|_  )
        _|  (     /   Amazon Linux AMI
