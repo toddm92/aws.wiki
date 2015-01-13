@@ -63,6 +63,7 @@ Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
 </pre>
 
 <b>Removing a pem key from your keychain</b>
+<i>Note: The public key is required to remove it from the keychain.</i>
 <pre>
 ssh-add -d ~/aws/keys/my-keys.pub
 Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
