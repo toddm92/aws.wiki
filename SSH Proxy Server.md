@@ -1,6 +1,4 @@
-### Setting up a SSH Proxy Server
-
-<b>Steps to setup a SSH proxy/bastion server</b>
+<b>Steps to setup a SSH Proxy/bastion server</b>
 <ol>
 <li> Launch an AWS linux instance in a publicly accessible subnet within your VPC
 <li> Associate an EIP (or public IP) with the new instance
@@ -9,9 +7,9 @@
 <li> Perform a yum update and harden the OS { turn off unneeded services, enable selinux, etc. }
 </ol>
 
-### Setting up your local SSH config
+<b>Setting up your local SSH config</b>
 
-ssh -i <the_pem_key_assigned_to_your_proxy_instance> -W %h:%p ec2-user@<your_proxy_public_EIP_address>
+ssh -i &lt;the_pem_key_assigned_to_your_proxy_instance&gt; -W %h:%p ec2-user@&lt;your_proxy_public_EIP_address&gt;
 
 <b>~/.ssh/config</b>
 <pre>
@@ -23,7 +21,7 @@ Host 10.10.*
 
 Logging into an instance located in a private subnet using the proxy.
 
-ssh -l ec2-user -i <private_instance_pem_key> <private_instance_ip_address>
+ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
 
 <pre>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
