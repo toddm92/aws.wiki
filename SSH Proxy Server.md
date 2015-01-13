@@ -21,14 +21,14 @@ Host 10.10.*
 #
 </pre>
 
-<b>Logging into an instance located in a private subnet using the proxy.</b>
+<b>Logging into an instance located in a private subnet using the proxy</b>
 <pre>
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
 </pre>
 
 <pre>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
-Last login: Tue Jan 13 20:54:51 2015 from ip-10-76-244-4.ec2.internal
+Last login: Tue Jan 13 20:54:51 2015 from ip-10-10-244-4.ec2.internal
 
        __|  __|_  )
        _|  (     /   Amazon Linux AMI
@@ -36,7 +36,7 @@ Last login: Tue Jan 13 20:54:51 2015 from ip-10-76-244-4.ec2.internal
 ...
 </pre>
 
-Adding your pem key to the keychain (Mac OS) 
+<b>Adding your pem key to the keychain (Mac OS)</b>
 
 <pre>
 ssh-add ~/aws/keys/my-keys.pem
@@ -53,7 +53,7 @@ ssh-add -l
 
 <pre>
 ssh -l ec2-user 10.76.245.42
-Last login: Tue Jan 13 20:25:26 2015 from ip-10-76-244-22.ec2.internal
+Last login: Tue Jan 13 20:25:26 2015 from ip-10-10-244-4.ec2.internal
 
        __|  __|_  )
        _|  (     /   Amazon Linux AMI
