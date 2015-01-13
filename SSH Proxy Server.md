@@ -13,9 +13,7 @@
 ProxyCommand ssh -i &lt;proxy_pem_key&gt; -W %h:%p ec2-user@&lt;proxy_public_EIP_address&gt;
 </pre>
 
-<b>~/.ssh/config</b>
-
-Example:
+<b>~/.ssh/config</b> Example:
 <pre>
 # Proxy for my private subnets: vpc-9871c123 10.10.0.0/16
 Host 10.10.*
