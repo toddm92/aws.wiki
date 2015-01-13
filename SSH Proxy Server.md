@@ -9,7 +9,9 @@
 
 <b>Setting up your local SSH config</b>
 
-ssh -i &lt;the_pem_key_assigned_to_your_proxy_instance&gt; -W %h:%p ec2-user@&lt;your_proxy_public_EIP_address&gt;
+<pre>
+ProxyCommand ssh -i <pem_key_assigned_to_your_proxy> -W %h:%p ec2-user@<proxy_public_EIP_address>
+</pre>
 
 <b>~/.ssh/config</b>
 <pre>
