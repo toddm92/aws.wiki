@@ -14,17 +14,19 @@ ProxyCommand ssh -i &lt;proxy_pem_key&gt; -W %h:%p ec2-user@&lt;proxy_public_EIP
 </code></pre>
 
 Example <b>~/.ssh/config</b> file:
-<pre>
+
+<pre><code>
 # Proxy for my private subnets: vpc-9871c123 10.10.0.0/16
 Host 10.10.*
     ProxyCommand ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@54.174.198.212
 #
-</pre>
+</code></pre>
 
 <b>Logging into an instance located in a private subnet</b>
-<pre>
+
+<pre><code>
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
-</pre>
+</code></pre>
 
 Example:
 <pre>
