@@ -24,6 +24,7 @@ Host 10.10.*
 
 <b>Logging into an instance located in a private subnet</b>
 
+
 <pre><code>
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
 </code></pre>
@@ -48,6 +49,7 @@ Identity added: /Users/Dude/aws/keys/my-keys.pem (/Users/Dude/aws/keys/my-keys.p
 </code></pre>
 
 <b>Listing the keys in your keychain</b>
+
 
 <pre><code>
 ssh-add -l
