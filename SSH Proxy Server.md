@@ -7,6 +7,10 @@
 <li> Perform a yum update and harden the OS { turn off unneeded services, enable selinux, etc. }
 </ol>
 
+
+***
+
+
 <b>Setting up your local SSH config</b>
 
 <pre><code>
@@ -39,6 +43,10 @@ Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
 ...
 [ec2-user@ip-10-10-245-42 ~]$ 
 </code></pre>
+
+
+***
+
 
 <b>Adding a pem key to your keychain (Mac OS)</b>
 <p>
