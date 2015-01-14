@@ -23,8 +23,7 @@ Host 10.10.*
 </code></pre>
 
 <b>Logging into an instance located in a private subnet</b>
-
-
+<p>
 <pre><code>
 ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt;
 </code></pre>
@@ -57,8 +56,7 @@ ssh-add -l
 </code></pre>
 
 <b>Logging back into your private instance</b>
-
-
+<p>
 Example:
 <pre>
 ssh -l ec2-user 10.10.245.42
