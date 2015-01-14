@@ -29,7 +29,7 @@ ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_addr
 </code></pre>
 
 Example:
-<pre>
+<pre><code>
 ssh -l ec2-user -i ~/aws/keys/my-keys.pem 10.10.245.42
 Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
 
@@ -38,7 +38,7 @@ Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
       ___|\___|___|
 ...
 [ec2-user@ip-10-10-245-42 ~]$ 
-</pre>
+</code></pre>
 
 <b>Adding a pem key to your keychain (Mac OS)</b>
 <p>
@@ -57,9 +57,8 @@ ssh-add -l
 
 <b>Logging back into your private instance</b>
 <p>
-
 Example:
-<pre>
+<pre><code>
 ssh -l ec2-user 10.10.245.42
 Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
 
@@ -68,12 +67,12 @@ Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
       ___|\___|___|
 ...
 [ec2-user@ip-10-10-245-42 ~]$ 
-</pre>
+</code></pre>
 
 <b>Removing a pem key from your keychain</b>
 
 <i>Note: The public key is required to remove it from the keychain.</i>
-<pre>
+<pre><code>
 ssh-add -d ~/aws/keys/my-keys.pub
 Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
-</pre>
+</code></pre>
