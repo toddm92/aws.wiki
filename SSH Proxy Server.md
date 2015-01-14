@@ -57,6 +57,7 @@ ssh-add -l
 
 <b>Logging back into your private instance</b>
 <p>
+
 Example:
 <pre>
 ssh -l ec2-user 10.10.245.42
