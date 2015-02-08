@@ -12,7 +12,7 @@ Important factors to consider.
 
 <ol>
 <li>IAM Resource Level Permissions
-<li>Tagging
+<li>Using Tags
 <li>CloudTrail
 <li>Third Party Applications
 </ol>
@@ -75,6 +75,6 @@ A resource-level policy allows for more granularity.  An IAM user assigned this 
 }
 </pre>
 
-### Tagging
+### Using Tags
 
 Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't permit tags.  To secure your resources using tags, you could tag all your production EC2 instances "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.  Tags have a drawback however.
