@@ -113,6 +113,8 @@ Using tags as a basis for setting permissions on instances also has a limitation
 
 ### CloudTrail
 
+AWS CloudTrail is a service that records a history of API calls for your account.
+
 ### Resources
 
 [AWS Services That Support IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/Using_SpecificProducts.html)
