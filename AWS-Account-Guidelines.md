@@ -1,10 +1,14 @@
 ### Purpose
 
-Define an AWS account standard.  Use different AWS accounts to separate environments {Production, Stage & Dev} versus using IAM users, groups and roles to secure resources within a single account.  A hybrid approach {Production & Non-Production} is also an option.
+Define an AWS account standard.
+
+### Options
+
+Use different AWS accounts to separate environments {Production, Stage & Dev} versus using IAM users, groups and roles to secure resources within a single account.  A hybrid approach {Production & Non-Production} is also an option.
 
 ### Factors
 
-Some important factors to consider...
+Important factors to consider.
 
 <ol>
 <li>IAM Resource Level Permissions
@@ -15,7 +19,7 @@ Some important factors to consider...
 
 ### IAM Resource Level Permissions
 
-Resource-level permissions allow you to specify individual resources (ARNs) within a service in an IAM policy.  Not all AWS services support resource-level permissions. Some notable services that currently do not support resource-level permissions include:
+Resource-level permissions allow you to specify individual **resources** (ARNs) within a service in an IAM policy.  Not all AWS services support resource-level permissions. Some notable services that currently do not support resource-level permissions include:
 
 <ul>
 <li> Auto Scaling
@@ -25,11 +29,11 @@ Resource-level permissions allow you to specify individual resources (ARNs) with
 <li> AWS Billing and Cost Management
 </ul>
 
-Action-level permissions specify individual actions for a service in an IAM policy.  IAM users have the same privileges for all the resources for that service.
+Action-level permissions specify individual **actions** for a service in an IAM policy.  IAM users have the same privileges for all the resources for that service.
 
 **Examples**
 
-This action-level policy permits CloudWatch read-only logs access.  Users assigned this policy would have read-only access to all log resources.
+This action-level policy permits CloudWatch read-only log access.  IAM users assigned this policy will have read-only access to all CloudWatch log resources.
 
 <pre>
 {
@@ -48,6 +52,29 @@ This action-level policy permits CloudWatch read-only logs access.  Users assign
 }
 </pre>
 
-A resource-level policy allows for more granularity.  This policy 
+A resource-level policy allows for more granularity.  An IAM user assigned this policy will have full access to Route 53, but will not be allowed to make changes to a specific resource (ARN).
+
+<pre>
+{
+  "Version" : "2012-10-17",
+  "Statement" : [
+    {
+      "Action" : "route53:*",
+      "Effect" : "Allow",
+      "Resource" : "*"
+    },
+    {
+      "Action" : [
+        "route53:ChangeResourceRecordSets",
+        "route53:DeleteHostedZone"
+      ],
+      "Effect" : "Deny",
+      "Resource" : "arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"
+    }
+  ]
+}
+</pre>
 
 ### Tagging
+
+Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't permit tags.  To secure your resources using tags, you could tag all your production EC2 instances "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.  Tags have a drawback however.
