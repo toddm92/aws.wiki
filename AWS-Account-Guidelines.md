@@ -52,7 +52,7 @@ This action-level policy permits CloudWatch read-only log access.  IAM users ass
 }
 </pre>
 
-A resource-level policy restricts access to a specific ARN.  An IAM user assigned the policy below will have full access to the Route 53 service, but will not be allowed to make changes to a specific hosted zone ("arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW").
+A resource-level policy restricts access to specific ARNs.  An IAM user assigned the policy below will have full access to the Route 53 service, but will not be allowed to make changes to a specific hosted zone.  In this case the resource; _"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"_.
 
 <pre>
 {
