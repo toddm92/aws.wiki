@@ -29,5 +29,25 @@ Action-level permissions specify individual actions for a service in an IAM poli
 
 **Examples**
 
+This action-level policy permits CloudWatch read-only logs access.  Users assigned this policy would have read-only access to all log resources.
+
+<pre>
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Action": [
+        "logs:Describe*",
+        "logs:Get*",
+        "logs:TestMetricFilter"
+      ],
+      "Effect": "Allow",
+      "Resource": "*"
+    }
+  ]
+}
+</pre>
+
+A resource-level policy allows for more granularity.  This policy 
 
 ### Tagging
