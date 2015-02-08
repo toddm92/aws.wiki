@@ -33,7 +33,7 @@ Action-level permissions specify individual **actions** for a service in an IAM 
 
 **Examples**
 
-This action-level policy permits CloudWatch read-only log access.  IAM users assigned this policy will have read-only access to all CloudWatch log resources.
+This action-level policy permits CloudWatch read-only log access.  IAM users assigned this policy will have read-only access to _all_ CloudWatch logs.
 
 <pre>
 {
