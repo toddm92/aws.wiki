@@ -110,3 +110,8 @@ The following policy explicitly denies a user the ability to manage "Prod" insta
 </pre>
 
 Using tags as a basis for setting permissions on instances also has a limitation.  In order to lock down your tags, you'll also need to restrict which users have the ability to create and delete tags.
+
+### Resources
+
+[AWS Services That Support IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/Using_SpecificProducts.html)
+[Tagging Your Amazon EC2 Resources](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
