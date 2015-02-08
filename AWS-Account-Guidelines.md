@@ -12,7 +12,7 @@ Important factors and limitations to consider.
 
 <ol>
 <li>IAM Resource Level Permissions
-<li>Using Tags
+<li>Tagging EC2 Resources
 <li>CloudTrail
 <li>Third Party Applications
 </ol>
