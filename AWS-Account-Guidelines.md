@@ -37,16 +37,16 @@ This action-level policy permits CloudWatch read-only log access.  IAM users ass
 
 <pre>
 {
-  "Version": "2012-10-17",
-  "Statement": [
+  "Version" : "2012-10-17",
+  "Statement" : [
     {
-      "Action": [
+      "Action" : [
         "logs:Describe*",
         "logs:Get*",
         "logs:TestMetricFilter"
       ],
-      "Effect": "Allow",
-      "Resource": "*"
+      "Effect" : "Allow",
+      "Resource" : "*"
     }
   ]
 }
@@ -77,4 +77,36 @@ A resource-level policy allows for more granularity.  An IAM user assigned this 
 
 ### Using Tags
 
-Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't permit tags.  To secure your resources using tags, you could tag all your production EC2 instances "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.  Tags have a drawback however.
+Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the key value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
+
+Example
+
+The following policy explicitly denies a user the ability to manage a critical "Prod" instances.
+
+<pre>
+{
+  "Version" : "2012-10-17",
+  "Statement" : [
+    {
+      "Action" : [
+        "ec2:StartInstances",
+        "ec2:StopInstances",	  
+        "ec2:RebootInstances",
+	"ec2:TerminateInstances"
+      ],
+      "Condition" : {
+        "StringEquals" : {
+          "ec2:ResourceTag/Env":"Prod"
+        }
+      },
+      "Resource" : [
+        "arn:aws:ec2:us-east-1:xxxx:instance/*"
+
+      ],
+      "Effect" : "Deny"
+    }
+  ]
+}
+</pre>
+
+If you decide to use tags as a basis for setting permissions on instances you'll need to restrict which users have permissions to apply, remove and modify tags.  This means restricting users that have permissions to use the ec2:CreateTags and ec2:DeleteTags actions.
