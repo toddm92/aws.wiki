@@ -115,6 +115,7 @@ Using tags as a basis for setting permissions on instances also has a limitation
 
 ### Resources
 
-[AWS Services That Support IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/Using_SpecificProducts.html)
-
-[Tagging Your Amazon EC2 Resources](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
+<ul>
+<li>[AWS Services That Support IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/Using_SpecificProducts.html)
+<li>[Tagging Your Amazon EC2 Resources](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
+</ul>
