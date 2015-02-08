@@ -19,7 +19,7 @@ Important factors and limitations to consider.
 
 ### IAM Resource Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies allow for more granularity versus action-level only polices.  Not all AWS services support resource-level permissions however. Some notable services that currently do not support resource-level permissions include:
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.  Not all AWS services support resource-level permissions however. Some notable services that are not currently supported include:
 
 <ul>
 <li> Auto Scaling
@@ -29,7 +29,7 @@ Resource-level permissions allow you to specify individual **resources** (ARNs) 
 <li> AWS Billing and Cost Management
 </ul>
 
-Action-level permissions specify individual **actions** for a service in an IAM policy.  IAM users have the same privileges for all the resources for that service.
+Action-level permissions specify individual **actions** for a service in an IAM policy.  Users have the same privileges for all the resources for that service.
 
 **Examples**
 
@@ -52,7 +52,7 @@ This action-level policy permits CloudWatch read-only log access.  IAM users ass
 }
 </pre>
 
-A resource-level policy provides more granularity.  An IAM user assigned this policy will have full access to the service Route 53, but will not be allowed to make changes to specific resources (ARNs).
+A resource-level policy restricts access to a specific ARN.  An IAM user assigned this policy will have full access to the Route 53 service, but will not be permitted to make changes to a specific hosted zone.
 
 <pre>
 {
@@ -77,11 +77,11 @@ A resource-level policy provides more granularity.  An IAM user assigned this po
 
 ### Using Tags
 
-Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the key value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
+Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the Key/Value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
 
 Example
 
-The following policy explicitly denies a user the ability to manage a critical "Prod" instances.
+The following policy explicitly denies a user the ability to manage "Prod" instances.
 
 <pre>
 {
@@ -109,4 +109,4 @@ The following policy explicitly denies a user the ability to manage a critical "
 }
 </pre>
 
-If you decide to use tags as a basis for setting permissions on instances you'll need to restrict which users have permissions to apply, remove and modify tags.  This means restricting users that have permissions to use the ec2:CreateTags and ec2:DeleteTags actions.
+Using tags as a basis for setting permissions on instances also has a limitation.  In order to lock down your tags, you'll also need to restrict which users have the ability to create and delete tags.
