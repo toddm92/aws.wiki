@@ -4,16 +4,18 @@ Define a standard: When to use different AWS accounts to separate environments {
 
 ### Factors
 
-<ul>
+Some important factors to consider...
+
+<ol>
 <li>IAM Resource Level Permissions
 <li>Tagging
 <li>CloudTrail
 <li>Third Party Applications
-</ul>
+</ol>
 
 ### IAM Resource Level Permissions
 
-Resource-level permissions allow you to specify individual resources (ARNs) within an IAM policy.  Not all AWS services support resource-level permissions. Some notable AWS services that currently do not support resource-level permissions include:
+Resource-level permissions allow you to specify individual resources (ARNs) within an IAM policy.  Not all AWS services support resource-level permissions. Some notable services that currently do not support resource-level permissions include:
 
 <ul>
 <li> Auto Scaling
