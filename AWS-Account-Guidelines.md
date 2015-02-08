@@ -8,7 +8,7 @@ Use different AWS accounts to separate environments {Production, Stage & Dev} ve
 
 ### Factors
 
-Important factors to consider.
+Important factors and limitations to consider.
 
 <ol>
 <li>IAM Resource Level Permissions
