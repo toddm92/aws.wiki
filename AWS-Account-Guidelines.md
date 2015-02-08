@@ -19,7 +19,7 @@ Important factors and limitations to consider.
 
 ### IAM Resource Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) within a service in an IAM policy.  Not all AWS services support resource-level permissions. Some notable services that currently do not support resource-level permissions include:
+Resource-level permissions allow you to specify individual **resources** (ARNs) within a service in an IAM policy.  Resource-level policies allow for more granularity versus action-level only polices.  Not all AWS services support resource-level permissions however. Some notable services that currently do not support resource-level permissions include:
 
 <ul>
 <li> Auto Scaling
@@ -52,7 +52,7 @@ This action-level policy permits CloudWatch read-only log access.  IAM users ass
 }
 </pre>
 
-A resource-level policy allows for more granularity.  An IAM user assigned this policy will have full access to Route 53, but will not be allowed to make changes to a specific resource (ARN).
+A resource-level policy provides more granularity.  An IAM user assigned this policy will have full access to the service Route 53, but will not be allowed to make changes to specific resources (ARNs).
 
 <pre>
 {
