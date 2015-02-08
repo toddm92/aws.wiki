@@ -29,7 +29,7 @@ Resource-level permissions allow you to specify individual **resources** (ARNs) 
 <li> AWS Billing and Cost Management
 </ul>
 
-Action-level permissions specify individual **actions** for a service in an IAM policy.  Users have the same privileges for all the resources for that service.
+Action-level permissions specify individual **actions** for a service in an IAM policy.  Users have the same privileges for all the resources of that service.
 
 **Examples**
 
