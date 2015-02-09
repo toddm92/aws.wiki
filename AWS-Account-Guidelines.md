@@ -26,6 +26,10 @@ IAM factors and limitations to consider when using a single or hybrid approach.
 <li>Tagging EC2 Resources
 </ul>
 
+### Managing a VPC
+
+
+
 ### IAM Resource and Action Level Permissions
 
 Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions.
