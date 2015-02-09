@@ -4,7 +4,7 @@ Define an AWS account standard.
 
 ### Options
 
-Assuming three distinct environments; Production, Stage and Development
+Assuming three distinct environments; Production, Stage and Development:
 
 <ol>
 <li>Use a different AWS account to separate each environment
