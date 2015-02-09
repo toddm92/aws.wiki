@@ -26,9 +26,24 @@ IAM factors and limitations to consider when using a single or hybrid approach.
 <li>Tagging EC2 Resources
 </ul>
 
-### Managing a VPC
+### Controlling Access to VPC Resources
 
-Controlling access to VPC resources..
+IAM provides security controls for managing EC2 instances in your VPC.  For example, you can establish a policy that permits instances to be launched into a specified VPC/subnet by applying the condition key "ec2:Vpc" to a subnet ARN.
+
+<pre>
+...
+"Effect": "Allow",
+"Action": "ec2:RunInstances",
+"Resource": "arn:aws:ec2:us-east-1:xxxxx:subnet/*",
+   "Condition": {
+    "StringEquals": {
+       "ec2:Vpc": "arn:aws:ec2:us-east-1:xxxxx:vpc/vpc-1234abcd"
+       }
+    }
+...
+</pre>
+
+Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {StartInstances, StopInstances, TerminateInstances and RebootInstances} actions.  Tagging these resources, or using one of the other available conditions is still an option.
 
 ### IAM Resource and Action Level Permissions
 
