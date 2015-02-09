@@ -43,7 +43,7 @@ IAM provides security controls for managing EC2 instances in your VPC.  For exam
 ...
 </pre>
 
-Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {StartInstances, StopInstances, TerminateInstances and RebootInstances} actions.  Tagging these resources, or using one of the other available conditions is still an option.
+Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Tagging your instances, or using one of the other available conditions is still an option.
 
 ### IAM Resource and Action Level Permissions
 
