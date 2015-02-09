@@ -18,7 +18,7 @@ Combining environments into a single account whether it be all three environment
 
 ### IAM Policies
 
-IAM factors and limitations to consider.
+IAM factors and limitations to consider when using a single or hybrid approach.
 
 <ul>
 <li>VPCs
@@ -28,9 +28,9 @@ IAM factors and limitations to consider.
 
 ### IAM Resource and Action Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Example: _"Resource" : "arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"_  Policies with resource-level permissions provide more granularity versus policies with only action-level permissions.
 
-Action-level permissions specify individual **actions** for a service in an IAM policy.  Users have the same privileges for all the resources of that service.
+Action-level permissions specify individual **actions** for a service in an IAM policy.  Users however, have the same privileges for _all_ the resources of that service.  Example: _"Resource" : "*"_
 
 Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
 
