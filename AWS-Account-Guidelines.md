@@ -12,7 +12,7 @@ Assuming three distinct environments; Production, Stage and Development:
 <li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
 </ol>
 
-### Using a Different Account For Each Environment
+### Using Different Accounts For Each Environment
 
 Using different accounts creates strong separation between all resources in each account. This approach can also present some challenges.
 
