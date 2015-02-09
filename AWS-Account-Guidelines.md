@@ -1,15 +1,13 @@
 ### Purpose
 
-Outline the data needed to help aid in defining an AWS account standard.
+Outline the data needed to help aid in defining an AWS account standard.  The assumption is that we have three distinct environments; Production, Stage and Development.
 
-### Options
-
-Assuming three distinct environments; Production, Stage and Development:
+### Account Options
 
 <ol>
-<li>Use a different AWS account to separate each environment
-<li>Create a single AWS account combining all three environments
-<li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
+<li>Use a different AWS account to separate each environment.
+<li>Create a single AWS account combining all three environments.
+<li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution).
 </ol>
 
 ### Using Different Accounts For Each Environment
@@ -18,7 +16,7 @@ Using different accounts creates strong separation between all resources in each
 
 For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
 
-Billing may also present the inconvenience of having to consolidate billing across the three accounts.
+This solution may also present the inconvenience of having to consolidate billing across the three accounts.
 
 ### Combining Multiple Environments in a Single Account
 
@@ -34,16 +32,12 @@ Outlined below are a few IAM policy limitations to consider when combining multi
 
 **IAM Resource and Action Level Permissions**
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions.
-
-Example:
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions. Example:
 <pre>
 {"Action":"route53:*", "Resource":"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"}
 </pre>
 
-Action-level permissions specify individual **actions** for a service in an IAM policy.  Users however, have the same privileges for _all_ the resources of that service.
-
-Example:
+Action-level permissions specify individual **actions** for a service in an IAM policy.  Users however, have the same privileges for _all_ the resources of that service. Example:
 <pre>
 {"Action":"logs:*", "Resource":"*"}
 </pre>
