@@ -21,7 +21,7 @@ Combining environments into a single account whether it be all three environment
 IAM factors and limitations to consider when using a single or hybrid approach.
 
 <ul>
-<li>VPCs
+<li>Managing VPCs
 <li>IAM Resource and Action Level Permissions
 <li>Tagging EC2 Resources
 </ul>
