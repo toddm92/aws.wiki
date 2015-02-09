@@ -14,7 +14,9 @@ Assuming three distinct environments; Production, Stage and Development:
 
 ### Using a Different Account For Each Environment
 
-Using different accounts creates strong separation between all resources in each account. This approach can also present a challenge.  For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
+Using different accounts creates strong separation between all resources in each account. This approach can also present some challenges.
+
+For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
 
 Billing may also present the inconvenience of..
 
