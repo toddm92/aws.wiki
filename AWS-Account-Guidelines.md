@@ -75,7 +75,7 @@ Unfortunately, these conditions ("ec2:Vpc" and "ec2:Subnet") are currently not a
 
 Tags are a great way to organize AWS resources and view billing reports.  You can tag most all AWS resources.  To secure your resources using tags, you could tag all your production EC2 instances with the Value "Prod", for example.  Then define a policy to restrict users from resources in the production environment.
 
-Using tags as a basis for setting permissions on instances has a limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
+Using tags as a basis for setting permissions on instances however, has a major limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
 
 ### Other Services to Consider
 
