@@ -113,7 +113,7 @@ Using tags as a basis for setting permissions on instances also has a limitation
 
 ### CloudTrail
 
-AWS CloudTrail is a service that records a history of API calls for your account.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled, per region, for the entire account.  Using a multiple account approach ensures separation of your environments log data.  In a single account, CloudTrail information for all your environments is stored in a single S3 bucket (or optionally, a different bucket for each region).
+AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your environments log data.  In a single account, CloudTrail information for all your environments is stored in a single S3 bucket.
 
 ### Resources
 
