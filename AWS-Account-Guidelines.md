@@ -8,8 +8,8 @@ Assuming three distinct environments; Production, Stage and Development:
 
 <ol>
 <li>Use a different AWS account to separate each environment
-<li>A single account combining all three environments
-<li>Create a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
+<li>Create a single account combining all three environments
+<li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
 </ol>
 
 Using different accounts creates strong separation between all resources in each account. This approach can also present a challenge.  For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
