@@ -4,18 +4,26 @@ Define an AWS account standard.
 
 ### Options
 
-Use different AWS accounts to separate environments {Production, Stage & Dev} versus using IAM users, groups and roles to secure resources within a single account.  A hybrid approach {Production & Non-Production} is also an option.
-
-### Factors
-
-Important factors and limitations to consider.
+Assuming three distinct environments; Production, Stage and Development
 
 <ol>
+<li>Use a different AWS account to separate each environment (Clear separation)
+<li>Create a single AWS account for Production and a second to host Stage & Dev (Hybrid solution)
+<li>A single account combining all three environments
+</ol>
+
+Using different accounts (clear separation) creates strong separation between all resources in each account. This approach can also present a challenge.  For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
+
+Combining environments into a single account whether it be all three environments, or the hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
+
+### IAM Policies
+
+IAM factors and limitations to consider.
+
+<ul>
 <li>IAM Resource Level Permissions
 <li>Tagging EC2 Resources
-<li>CloudTrail
-<li>Third Party Applications
-</ol>
+</ul>
 
 ### IAM Resource Level Permissions
 
