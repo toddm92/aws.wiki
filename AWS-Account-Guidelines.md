@@ -28,7 +28,7 @@ IAM factors and limitations to consider when using a single or hybrid approach.
 
 ### IAM Resource and Action Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Policies with resource-level permissions provide more granularity versus policies with only action-level permissions.
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions.
 
 Example:
 
@@ -41,10 +41,10 @@ Action-level permissions specify individual **actions** for a service in an IAM 
 Example: 
 
 <pre>
-{"Action":"logs:*", "Resource" : "*"}
+{"Action":"logs:*", "Resource":"*"}
 </pre>
 
-Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
+Note: Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
 
 <ul>
 <li> Auto Scaling
@@ -62,7 +62,7 @@ Using tags as a basis for setting permissions on instances also has a glaring li
 
 ### CloudTrail
 
-AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your environments CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.
+AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your environments CloudTrail data.  In a single or hybrid account, CloudTrail information for all your environments is stored together in the same location.
 
 ### Resources
 
