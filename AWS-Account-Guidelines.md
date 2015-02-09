@@ -21,29 +21,10 @@ Combining environments into a single account whether it be all three environment
 IAM factors and limitations to consider when using a single or hybrid account approach.
 
 <ul>
-<li>Managing VPCs
 <li>IAM Resource and Action Level Permissions
+<li>Managing VPCs
 <li>Tagging EC2 Resources
 </ul>
-
-### Controlling Access to VPC Resources
-
-IAM provides security controls for managing EC2 instances in your VPC.  For example, you can establish a policy that permits instances to be launched into a specified VPC/subnet by applying the condition key "ec2:Vpc" to a subnet ARN.
-
-<pre>
-...
-"Effect": "Allow",
-"Action": "ec2:RunInstances",
-"Resource": "arn:aws:ec2:us-east-1:xxxxx:subnet/*",
-   "Condition": {
-    "StringEquals": {
-       "ec2:Vpc": "arn:aws:ec2:us-east-1:xxxxx:vpc/vpc-1234abcd"
-       }
-    }
-...
-</pre>
-
-Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Tagging your instances, or using one of the other available conditions is still an option.
 
 ### IAM Resource and Action Level Permissions
 
@@ -72,6 +53,25 @@ Note: Not all AWS services support resource-level permissions.  Some notable ser
 <li> AWS Config
 <li> AWS Billing and Cost Management
 </ul>
+
+### Controlling Access to VPC Resources
+
+IAM provides security controls for managing EC2 instances in your VPC.  For example, you can establish a policy that permits instances to be launched into a specified VPC/subnet by applying the condition key "ec2:Vpc" to a subnet ARN.
+
+<pre>
+...
+"Effect": "Allow",
+"Action": "ec2:RunInstances",
+"Resource": "arn:aws:ec2:us-east-1:xxxxx:subnet/*",
+   "Condition": {
+    "StringEquals": {
+       "ec2:Vpc": "arn:aws:ec2:us-east-1:xxxxx:vpc/vpc-1234abcd"
+       }
+    }
+...
+</pre>
+
+Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Tagging your instances, or using one of the other available conditions is still an option.
 
 ### Using Tags
 
