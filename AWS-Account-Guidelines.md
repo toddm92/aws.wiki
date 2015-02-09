@@ -28,7 +28,7 @@ IAM factors and limitations to consider when using a single or hybrid approach.
 
 ### Managing a VPC
 
-
+Controlling access to VPC resources..
 
 ### IAM Resource and Action Level Permissions
 
