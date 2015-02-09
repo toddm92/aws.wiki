@@ -31,7 +31,7 @@ IAM factors and limitations to consider when using a single or hybrid account ap
 Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions.
 
 Example:
-
+<br>
 <pre>
 {"Action":"route53:*", "Resource":"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"}
 </pre>
@@ -39,7 +39,7 @@ Example:
 Action-level permissions specify individual **actions** for a service in an IAM policy.  Users however, have the same privileges for _all_ the resources of that service.
 
 Example: 
-
+<br>
 <pre>
 {"Action":"logs:*", "Resource":"*"}
 </pre>
