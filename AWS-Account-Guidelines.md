@@ -18,7 +18,7 @@ Combining environments into a single account whether it be all three environment
 
 ### IAM Policies
 
-IAM factors and limitations to consider when using a single or hybrid approach.
+IAM factors and limitations to consider when using a single or hybrid account approach.
 
 <ul>
 <li>Managing VPCs
