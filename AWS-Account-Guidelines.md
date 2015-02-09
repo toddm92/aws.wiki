@@ -27,17 +27,7 @@ IAM factors and limitations to consider.
 
 ### IAM Resource and Action Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.  Not all AWS services support resource-level permissions.
-
-Some notable services that are not currently supported include:
-
-<ul>
-<li> Auto Scaling
-<li> Amazon ElastiCache
-<li> Amazon CloudWatch
-<li> AWS Config
-<li> AWS Billing and Cost Management
-</ul>
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.
 
 Action-level permissions specify individual **actions** for a service in an IAM policy.  Users have the same privileges for all the resources of that service.
 
@@ -84,6 +74,16 @@ A resource-level policy restricts access to specific ARNs.  An IAM user assigned
   ]
 }
 </pre>
+
+Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
+
+<ul>
+<li> Auto Scaling
+<li> Amazon ElastiCache
+<li> Amazon CloudWatch
+<li> AWS Config
+<li> AWS Billing and Cost Management
+</ul>
 
 ### Using Tags
 
