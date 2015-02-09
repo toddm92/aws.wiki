@@ -27,7 +27,9 @@ IAM factors and limitations to consider.
 
 ### IAM Resource Level Permissions
 
-Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.  Not all AWS services support resource-level permissions however. Some notable services that are not currently supported include:
+Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.  Not all AWS services support resource-level permissions.
+
+Some notable services that are not currently supported include:
 
 <ul>
 <li> Auto Scaling
