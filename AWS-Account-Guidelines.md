@@ -8,7 +8,7 @@ Assuming three distinct environments; Production, Stage and Development:
 
 <ol>
 <li>Use a different AWS account to separate each environment
-<li>Create a single account combining all three environments
+<li>Create a single AWS account combining all three environments
 <li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
 </ol>
 
