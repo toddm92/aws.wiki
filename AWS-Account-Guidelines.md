@@ -2,7 +2,7 @@
 
 Outline the data needed to help aid in defining an AWS account standard.  The assumption is that we have three distinct environments; Production, Stage and Development.
 
-### Account Options
+### AWS Account Options
 
 <ol>
 <li>Use a different AWS account to separate each environment.
