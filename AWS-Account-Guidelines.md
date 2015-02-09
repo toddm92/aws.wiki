@@ -52,7 +52,7 @@ This action-level policy permits CloudWatch read-only log access.  IAM users ass
 }
 </pre>
 
-A resource-level policy restricts access to specific ARNs.  An IAM user assigned the policy below will have full access to the Route 53 service, but will not be allowed to make changes to a specific hosted zone.  In this case the resource; _"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"_.
+A resource-level policy restricts access to specific ARNs.  An IAM user assigned the policy below will have full access to the Route 53 service, but will not be allowed to make changes to a specific hosted zone.  In this case the resource, _"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"_.
 
 <pre>
 {
@@ -77,7 +77,7 @@ A resource-level policy restricts access to specific ARNs.  An IAM user assigned
 
 ### Using Tags
 
-Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two notable resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the Key/Value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
+Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the Key/Value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
 
 **Example**
 
