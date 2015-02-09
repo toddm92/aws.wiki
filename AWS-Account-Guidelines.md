@@ -1,6 +1,6 @@
 ### Purpose
 
-Define an AWS account standard.
+Outline the data needed to help aid in defining an AWS account standard.
 
 ### Options
 
@@ -12,21 +12,25 @@ Assuming three distinct environments; Production, Stage and Development:
 <li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
 </ol>
 
+### Using a Different Account For Each Environment
+
 Using different accounts creates strong separation between all resources in each account. This approach can also present a challenge.  For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
 
-Combining environments into a single account whether it be all three environments, or the hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
+Billing may also present the inconvenience of..
 
-### IAM Policies
+### Combining Multiple Environments in a Single Account
+
+Combining environments into a single account whether it be all three environments, or the hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
 
 IAM factors and limitations to consider when using a single or hybrid account approach.
 
 <ul>
 <li>IAM Resource and Action Level Permissions
-<li>Managing VPCs
-<li>Tagging EC2 Resources
+<li>Controlling Access to VPC Resources
+<li>Using Tags
 </ul>
 
-### IAM Resource and Action Level Permissions
+**IAM Resource and Action Level Permissions**
 
 Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.    Services that support resource-level permissions provide for more granularity versus services limited to action-level permissions.
 
@@ -42,7 +46,7 @@ Example:
 {"Action":"logs:*", "Resource":"*"}
 </pre>
 
-Note: Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
+_Note:_ Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
 
 <ul>
 <li> Auto Scaling
@@ -52,7 +56,7 @@ Note: Not all AWS services support resource-level permissions.  Some notable ser
 <li> AWS Billing and Cost Management
 </ul>
 
-### Controlling Access to VPC Resources
+**Controlling Access to VPC Resources**
 
 IAM provides security controls for managing EC2 instances in your VPC.  For example, you can establish a policy that permits instances to be launched into a specified VPC/subnet by applying the condition key "ec2:Vpc" to a subnet ARN.
 
@@ -71,13 +75,15 @@ IAM provides security controls for managing EC2 instances in your VPC.  For exam
 
 Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Although not as elegant, tagging your instances, or using one of the other available conditions is still an option.
 
-### Using Tags
+**Using Tags**
 
 Tags are a great way to organize AWS resources and view billing reports.  You can tag most all AWS resources.  To secure your resources using tags, you could tag all your production EC2 instances with the Value "Prod", for example.  Then define a policy to restrict users from resources in the production environment.
 
 Using tags as a basis for setting permissions on instances has a limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
 
-### CloudTrail
+### Other Items and Services to Consider
+
+**CloudTrail**
 
 AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.  This may be acceptable however, for the Stage and Dev environments.
 
