@@ -7,8 +7,8 @@ Define an AWS account standard.
 Assuming three distinct environments; Production, Stage and Development
 
 <ol>
-<li>Use a different AWS account to separate each environment (Clear separation)
-<li>Create a single AWS account for Production and a second to host Stage & Dev (Hybrid solution)
+<li>Use a different AWS account to separate each environment (clear separation)
+<li>Create a single AWS account for Production and a second to host Stage & Dev (hybrid solution)
 <li>A single account combining all three environments
 </ol>
 
