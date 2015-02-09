@@ -56,13 +56,13 @@ Note: Not all AWS services support resource-level permissions.  Some notable ser
 
 ### Using Tags
 
-Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  To secure your resources using tags, you could tag all your production EC2 instances with the Value "Prod", for example.  Then define a policy to restrict users from resources in the production environment.
+Tags are a great way to organize AWS resources and view billing reports.  You can tag most all AWS resources.  To secure your resources using tags, you could tag all your production EC2 instances with the Value "Prod", for example.  Then define a policy to restrict users from resources in the production environment.
 
 Using tags as a basis for setting permissions on instances also has a glaring limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
 
 ### CloudTrail
 
-AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.  This may be acceptable however, for your Stage and Dev environments.
+AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.  This may be acceptable however, for the Stage and Dev environments.
 
 ### Resources
 
