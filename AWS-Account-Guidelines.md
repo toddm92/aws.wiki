@@ -21,11 +21,11 @@ Combining environments into a single account whether it be all three environment
 IAM factors and limitations to consider.
 
 <ul>
-<li>IAM Resource Level Permissions
+<li>IAM Resource and Action Level Permissions
 <li>Tagging EC2 Resources
 </ul>
 
-### IAM Resource Level Permissions
+### IAM Resource and Action Level Permissions
 
 Resource-level permissions allow you to specify individual **resources** (ARNs) for a service in an IAM policy.  Resource-level policies provide more granularity versus action-level only polices.  Not all AWS services support resource-level permissions.
 
