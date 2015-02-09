@@ -22,9 +22,9 @@ Billing may also present the inconvenience of..
 
 ### Combining Multiple Environments in a Single Account
 
-Combining environments into a single account whether it be all three environments, or the hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
+Combining environments into a single account whether it be all three environments, or a hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
 
-IAM factors and limitations to consider when using a single or hybrid account approach.
+There are a few IAM policy limitations to consider when combining multiple environments into a single account.
 
 <ul>
 <li>IAM Resource and Action Level Permissions
