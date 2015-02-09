@@ -33,7 +33,7 @@ Resource-level permissions allow you to specify individual **resources** (ARNs) 
 Example:
 
 <pre>
- _{"Action":"route53:*", "Resource":"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"}_
+{"Action":"route53:*", "Resource":"arn:aws:route53:::hostedzone/ZMYP5IX6PL8YW"}
 </pre>
 
 Action-level permissions specify individual **actions** for a service in an IAM policy.  Users however, have the same privileges for _all_ the resources of that service.
@@ -41,7 +41,7 @@ Action-level permissions specify individual **actions** for a service in an IAM 
 Example: 
 
 <pre>
-_{"Action":"logs:*", "Resource" : "*"}_
+{"Action":"logs:*", "Resource" : "*"}
 </pre>
 
 Not all AWS services support resource-level permissions.  Some notable services that are not currently supported include:
