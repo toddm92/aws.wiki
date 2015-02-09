@@ -18,13 +18,13 @@ Using different accounts creates strong separation between all resources in each
 
 For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
 
-Billing may also present the inconvenience of..
+Billing may also present the inconvenience of having to consolidate billing across the three accounts.
 
 ### Combining Multiple Environments in a Single Account
 
 Combining environments into a single account whether it be all three environments, or a hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
 
-There are a few IAM policy limitations to consider when combining multiple environments into a single account.
+Outlined below are a few IAM policy limitations to consider when combining multiple environments into a single account.
 
 <ul>
 <li>IAM Resource and Action Level Permissions
@@ -75,7 +75,7 @@ IAM provides security controls for managing EC2 instances in your VPC.  For exam
 ...
 </pre>
 
-Unfortunately, these same conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Although not as elegant, tagging your instances, or using one of the other available conditions is still an option.
+Unfortunately, these conditions ("ec2:Vpc" and "ec2:Subnet") are currently not available for the {ec2:StartInstances, ec2:StopInstances, ec2:TerminateInstances and ec2:RebootInstances} actions.  Although not as elegant, tagging your instances, or using one of the other available conditions is still an option.
 
 **Using Tags**
 
@@ -83,11 +83,13 @@ Tags are a great way to organize AWS resources and view billing reports.  You ca
 
 Using tags as a basis for setting permissions on instances has a limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
 
-### Other Items and Services to Consider
+### Other Services to Consider
 
 **CloudTrail**
 
 AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.  This may be acceptable however, for the Stage and Dev environments.
+
+**Third Party Applications**
 
 ### Resources
 
