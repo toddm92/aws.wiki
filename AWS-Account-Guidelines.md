@@ -87,7 +87,7 @@ A resource-level policy restricts access to specific ARNs.  An IAM user assigned
 
 ### Using Tags
 
-Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the Key/Value "Prod", for example.  Then define your permissions in an IAM group to make sure only a subset of users have permissions to resources in the production environment.
+Tags are a great way to organize your AWS resources and view billing reports.  You can tag most all AWS resources.  Elastic IPs and Key Pairs are two key resources that currently don't support tags.  To secure your resources using tags, you could tag all your production EC2 instances with the Value "Prod", for example.  Then define a policy to restrict users from resources in the production environment.
 
 **Example**
 
@@ -123,7 +123,7 @@ Using tags as a basis for setting permissions on instances also has a limitation
 
 ### CloudTrail
 
-AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your environments log data.  In a single account, CloudTrail information for all your environments is stored in a single S3 bucket.
+AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your environments CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.
 
 ### Resources
 
