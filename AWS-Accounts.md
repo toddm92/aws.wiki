@@ -7,7 +7,7 @@ Outline the data needed to help aid in defining an AWS account standard.  The as
 <ol>
 <li>Use a different AWS account to separate each environment.
 <li>Create a single AWS account combining all three environments.
-<li>Use a single AWS account for Production and a second to host Stage & Dev (hybrid solution).
+<li>Use a single AWS account for Production and a second to host Stage & Dev (a hybrid solution).
 </ol>
 
 ### Using Different Accounts For Each Environment
