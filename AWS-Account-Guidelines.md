@@ -77,13 +77,15 @@ Tags are a great way to organize AWS resources and view billing reports.  You ca
 
 Using tags as a basis for setting permissions on instances however, has a major limitation.  In order to lock down your tags, you also need to restrict which users have the ability to create and delete tags.
 
-### Other Services to Consider
+### Other Services
 
 **CloudTrail**
 
 AWS CloudTrail is a service that records a history of API calls for your account and stores that information in a S3 bucket.  Using CloudTrail you can identify changes made to resources in your environment.  Trails are enabled per region for the entire account.  Using a multiple account approach ensures separation of your CloudTrail data.  In a single account, CloudTrail information for all your environments is stored together in the same location.  This may be acceptable however, for the Stage and Dev environments.
 
 **Third Party Applications**
+
+How third-party applications access and present your AWS account information is also something consider.
 
 ### Resources
 
