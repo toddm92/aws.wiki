@@ -1,6 +1,6 @@
 ### Purpose
 
-Outline the data needed to help aid in defining an AWS account standard.  The assumption is that we have three distinct environments; Production, Stage and Development.
+Outline the data needed to aid in defining an AWS account standard.  The assumption is that we will have three distinct environments; Production, Stage and Development.
 
 ### Account Options
 
