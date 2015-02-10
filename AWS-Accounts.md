@@ -22,7 +22,7 @@ This solution may also present the inconvenience of having to consolidate billin
 
 Combining environments into a single account whether it be all three environments, or a hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
 
-Outlined below are a few IAM policy limitations to consider when combining multiple environments into a single account.
+Outlined below are a few IAM policy limitations to consider when combining multiple environments into one account.
 
 <ul>
 <li>IAM Resource and Action Level Permissions
