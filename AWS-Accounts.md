@@ -5,20 +5,20 @@ Outline the data needed to aid in defining an AWS account standard.  The assumpt
 ### Account Options
 
 <ol>
-<li>Use a different AWS account to separate each environment.
+<li>Use multiple AWS accounts to separate each environment.
 <li>Create a single AWS account combining all three environments.
 <li>Use a single AWS account for Production and a second to host Stage & Dev (a hybrid solution).
 </ol>
 
-### Using Different Accounts For Each Environment
+### Using Multiple Accounts
 
-Using different accounts creates strong separation between all resources in each account. This approach can also present some challenges.
+Using a different account for each environment creates strong separation between all resources in each account. This approach can also present some challenges.
 
 For example, you need to re-create IAM users, groups, and policies under each account in order to manage user permissions.  This issue can be somewhat mitigated however, by using federated access.
 
 This solution may also present the inconvenience of having to consolidate billing across the three accounts.
 
-### Combining Multiple Environments in a Single Account
+### Combining Environments in a Single Account
 
 Combining environments into a single account whether it be all three environments, or a hybrid solution, simplifies the task of managing users and permissions.  It uses IAM users, groups and roles to secure resources within the account.
 
