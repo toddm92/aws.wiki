@@ -1,5 +1,11 @@
 ### S3
 
+**List buckets**
+
+<pre>
+aws s3 ls
+</pre>
+
 **Bucket location**
 
 <pre>
@@ -135,6 +141,8 @@ aws ec2 describe-instance-attribute \
 ***
 
 ### VPC
+
+**Describing**
 
 <pre>
 aws ec2 describe-vpcs
