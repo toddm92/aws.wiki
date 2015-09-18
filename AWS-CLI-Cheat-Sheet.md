@@ -6,6 +6,11 @@
 aws s3api get-bucket-location --bucket &lt;bucket-name&gt;
 </pre>
 
+**Logging status**
+
+<pre>
+aws s3api get-bucket-logging --bucket &lt;bucket-name&gt;
+</pre>
 ***
 
 ### Autoscaling
