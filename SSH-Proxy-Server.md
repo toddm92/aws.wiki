@@ -84,3 +84,10 @@ Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
 ssh-add -d ~/aws/keys/my-keys.pub
 Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
 </code></pre>
+
+<b> Notes: </b>
+<p>
+<b>Specify the proxy via the "-o" ssh option</b>
+<pre>
+ssh -l ec2-user -i <private_instance_pem_key> <private_instance_ip_address> -o ProxyCommand="ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@<proxy_ip_adress>"
+</pre>
