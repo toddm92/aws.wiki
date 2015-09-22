@@ -45,7 +45,7 @@ Last login: Tue Jan 13 20:25:51 2015 from ip-10-10-244-4.ec2.internal
 </code></pre>
 
 
-***
+<hr>
 
 
 <b>Adding a pem key to your keychain (Mac OS)</b>
@@ -78,16 +78,16 @@ Last login: Tue Jan 13 20:54:26 2015 from ip-10-10-244-4.ec2.internal
 </code></pre>
 
 <b>Removing a pem key from your keychain</b>
-
+<br>
 <i>Note: The public key is required to remove it from the keychain.</i>
 <pre><code>
 ssh-add -d ~/aws/keys/my-keys.pub
 Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
 </code></pre>
 
-<b> Notes: </b>
+<b> Other Notes: </b>
 <p>
-<b>Specify the proxy via the "-o" ssh option</b>
+Specify the proxy via the "-o" ssh option
 <pre>
 ssh -l ec2-user -i <private_instance_pem_key> <private_instance_ip_address> -o ProxyCommand="ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@<proxy_ip_adress>"
 </pre>
