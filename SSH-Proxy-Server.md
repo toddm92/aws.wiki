@@ -89,5 +89,5 @@ Identity removed: /Users/Dude/aws/keys/my-keys.pub (my-keys)
 <p>
 Specify the proxy via the "-o" ssh option
 <pre>
-ssh -l ec2-user -i <private_instance_pem_key> <private_instance_ip_address> -o ProxyCommand="ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@<proxy_ip_adress>"
+ssh -l ec2-user -i &lt;private_instance_pem_key&gt; &lt;private_instance_ip_address&gt; -o ProxyCommand="ssh -i ~/aws/keys/bastion.pem -W %h:%p ec2-user@&lt;proxy_ip_adress&gt;"
 </pre>
