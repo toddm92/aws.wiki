@@ -50,7 +50,7 @@ hold cmd + (select/drag) |
 
 **Settings**
 
-User preferences example:
+User preferences example (Preferences ==> Settings - User):
 ```
 {
 	"auto_complete_commit_on_tab": true,
