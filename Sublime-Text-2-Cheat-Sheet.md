@@ -17,7 +17,7 @@ keyboard shortcut | explanation
 cmd + opt + (arrows) | move between tabs
 cntl + tab | cycle through tabs
 cmd + (no.) | move to tab number
-cmd + p | goto anything (#txt - fuzzy search/ :50 - goto line no/ @)
+cmd + p | goto anything (#_txt_ - fuzzy search / :50 - goto line no. / @)
 cmd + cntl + p | project menu/history
 cmd + shift + p | command palette
 
