@@ -67,8 +67,10 @@ Note: "Vintage mode" = vim emulator ==> `ignored_packages":[ ]`
 
 Running from the Mac OS command-line:
 
-`ln -s "/Applications/Sublime Text 2.app/Contents/SharedSupport/bin/subl" ~/bin/subl`
-`subl --help`
+```
+ln -s "/Applications/Sublime Text 2.app/Contents/SharedSupport/bin/subl" ~/bin/subl
+subl --help
+```
 
 **References**
 
