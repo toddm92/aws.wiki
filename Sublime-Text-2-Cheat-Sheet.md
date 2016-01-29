@@ -63,7 +63,26 @@ User preferences example (Preferences ==> Settings - User):
 }
 ```
 
-Note: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
+:page_with_curl: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
+
+Project specific settings:
+
+edit _project-name_.sublime-project
+
+```
+{
+	"folders":
+	[
+		{
+			"path": "/Users/Dude/project-name"
+		}
+	],
+    "settings":
+    {
+        "tab_size": 4
+    }
+}
+```
 
 Running from the Mac OS command-line:
 
