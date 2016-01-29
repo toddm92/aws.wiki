@@ -63,11 +63,11 @@ User preferences example (Preferences ==> Settings - User):
 }
 ```
 
-:notebook: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
+:notebook: Note: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
 
 Project specific settings:
 
-:pencil: edit _project-name_.sublime-project
+edit _project-name_.sublime-project
 
 ```
 {
@@ -85,7 +85,7 @@ Project specific settings:
 }
 ```
 
-Running from the Mac OS command-line:
+Running Sublime from the Mac OS command-line:
 
 ```
 ln -s "/Applications/Sublime Text 2.app/Contents/SharedSupport/bin/subl" ~/bin/subl
