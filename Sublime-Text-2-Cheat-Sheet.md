@@ -63,7 +63,7 @@ User preferences example (Preferences ==> Settings - User):
 }
 ```
 
-Note: "Vintage mode" = vim emulator ==> `ignored_packages":[ ]`
+Note: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
 
 Running from the Mac OS command-line:
 
