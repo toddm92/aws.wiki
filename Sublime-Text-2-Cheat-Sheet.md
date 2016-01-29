@@ -79,7 +79,8 @@ edit _project-name_.sublime-project
 	],
     "settings":
     {
-        "tab_size": 4
+        "tab_size": 4,
+        "etc": "..."
     }
 }
 ```
