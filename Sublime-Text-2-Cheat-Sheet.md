@@ -63,11 +63,11 @@ User preferences example (Preferences ==> Settings - User):
 }
 ```
 
-:page_with_curl: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
+:notebook: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
 
 Project specific settings:
 
-edit _project-name_.sublime-project
+:pencil: edit _project-name_.sublime-project
 
 ```
 {
