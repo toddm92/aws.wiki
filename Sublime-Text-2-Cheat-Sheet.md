@@ -65,7 +65,6 @@ User preferences example (Preferences ==> Settings - User):
 
 :notebook: Note: "Vintage mode" = vim emulator ==> `ignored_packages":[]`
 
-
 Project specific settings:
 
 edit _project-name_.sublime-project
